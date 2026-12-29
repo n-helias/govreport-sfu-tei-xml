@@ -1,0 +1,30 @@
+{
+  "command": "python /Users/helias/Projects/govreport-sfu-tei-xml/src/biblio/format_references.py --overwrite",
+  "argv": [
+    "/Users/helias/Projects/govreport-sfu-tei-xml/src/biblio/format_references.py",
+    "--overwrite"
+  ],
+  "timestamp": "2026-12-29T15:01:41+07:00",
+  "git_commit": "23fc7e30fe77e064e2b49e0d98ef00abb057f60f",
+  "git_dirty": true,
+  "python": "3.11.17",
+  "packages": {
+    "natasha": "1.6.0",
+    "lxml": "6.2.1"
+  },
+  "params": {
+    "entries": 26
+  },
+  "inputs": [
+    {
+      "path": "literature/references.csv",
+      "sha256": "2142ac051b43155841c326088a9cf94d1f46f497bdfc55c886dec1409a3f6f90"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "manuscript/references.md",
+      "sha256": "b7c056e270d5d0001ca32fc38213bad78b5b0c9157c2d220781e5ade01b9b7dd"
+    }
+  ]
+}
