@@ -1,0 +1,33 @@
+{
+  "command": "python /Users/helias/Projects/govreport-sfu-tei-xml/src/manuscript/count_volume.py manuscript/references.md --output results/volume/references_only.md",
+  "argv": [
+    "/Users/helias/Projects/govreport-sfu-tei-xml/src/manuscript/count_volume.py",
+    "manuscript/references.md",
+    "--output",
+    "results/volume/references_only.md"
+  ],
+  "timestamp": "2026-12-29T15:10:59+07:00",
+  "git_commit": "2833351cc9f5e121e8feacda5a54e26da271bc6b",
+  "git_dirty": true,
+  "python": "3.11.17",
+  "packages": {
+    "natasha": "1.6.0",
+    "lxml": "6.2.1"
+  },
+  "params": {
+    "abstract_heading": "^(Аннотация|Abstract)\\b",
+    "exclude_heading": "^Пробелы и статус проверки"
+  },
+  "inputs": [
+    {
+      "path": "manuscript/references.md",
+      "sha256": "b7c056e270d5d0001ca32fc38213bad78b5b0c9157c2d220781e5ade01b9b7dd"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "results/volume/references_only.md",
+      "sha256": "6c0d443b262f6c17d4702bd6ffd7222760b0e928e6c05f56181e6efe01e9e85c"
+    }
+  ]
+}
