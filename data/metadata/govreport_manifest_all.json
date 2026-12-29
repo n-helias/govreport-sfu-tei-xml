@@ -9,7 +9,7 @@
     "report_url": "https://govreport.sfu-kras.ru/availableReports/report/2",
     "pdf_url": "https://govreport.sfu-kras.ru/uploads/GO_1863_sovremennyj_021b36db61.pdf",
     "pdf_original_url": "https://govreport.sfu-kras.ru/uploads/GO_1863_doreformen_ecc4bb574e.pdf",
-    "text_path": "data/reports_txt/1863_1863_всеподданнейший_отчет_воен_губернатора_города_красноярска_и_енисейского_граждан_губернатора.txt"
+    "text_path": "data/raw/reports_txt/1863_1863_всеподданнейший_отчет_воен_губернатора_города_красноярска_и_енисейского_граждан_губернатора.txt"
   },
   {
     "report_id": 3,
@@ -21,7 +21,7 @@
     "report_url": "https://govreport.sfu-kras.ru/availableReports/report/3",
     "pdf_url": "https://govreport.sfu-kras.ru/uploads/GO_1851_sovremennyj_8a336fc6b0.pdf",
     "pdf_original_url": "https://govreport.sfu-kras.ru/uploads/Otchet_gubernatora_za_1851_doreform_4721c44581.pdf",
-    "text_path": "data/reports_txt/1851_1851_отчет_енисейского_гражданского_губернатора_о_состоянии_енисейской_губернии.txt"
+    "text_path": "data/raw/reports_txt/1851_1851_отчет_енисейского_гражданского_губернатора_о_состоянии_енисейской_губернии.txt"
   },
   {
     "report_id": 5,
@@ -33,7 +33,7 @@
     "report_url": "https://govreport.sfu-kras.ru/availableReports/report/5",
     "pdf_url": "https://govreport.sfu-kras.ru/uploads/GO_1865_sovremennyj_99293fb86d.pdf",
     "pdf_original_url": "https://govreport.sfu-kras.ru/uploads/GO_1865_doreform_06e7ea3582.pdf",
-    "text_path": "data/reports_txt/1865_1865_отчет_о_состоянии_енисейской_губернии.txt"
+    "text_path": "data/raw/reports_txt/1865_1865_отчет_о_состоянии_енисейской_губернии.txt"
   },
   {
     "report_id": 6,
@@ -45,7 +45,7 @@
     "report_url": "https://govreport.sfu-kras.ru/availableReports/report/6",
     "pdf_url": "https://govreport.sfu-kras.ru/uploads/GO_1866_sovremennyj_8a4fdfca4a.pdf",
     "pdf_original_url": "https://govreport.sfu-kras.ru/uploads/GO_1866_doreform_d125924dc1.pdf",
-    "text_path": "data/reports_txt/1866_1866_отчет_о_состоянии_енисейской_губернии.txt"
+    "text_path": "data/raw/reports_txt/1866_1866_отчет_о_состоянии_енисейской_губернии.txt"
   },
   {
     "report_id": 8,
@@ -57,7 +57,7 @@
     "report_url": "https://govreport.sfu-kras.ru/availableReports/report/8",
     "pdf_url": "https://govreport.sfu-kras.ru/uploads/GO_1828_sovremennyj_1f38221e22.pdf",
     "pdf_original_url": "https://govreport.sfu-kras.ru/uploads/Otchet_gubernatora_za_1828_6b86731cf8.pdf",
-    "text_path": "data/reports_txt/1828_1828_отчет_губернатора_енисейской_губернии_совету_министра_внутренних_дел_по_управлению_губернией.txt"
+    "text_path": "data/raw/reports_txt/1828_1828_отчет_губернатора_енисейской_губернии_совету_министра_внутренних_дел_по_управлению_губернией.txt"
   },
   {
     "report_id": 9,
@@ -69,7 +69,7 @@
     "report_url": "https://govreport.sfu-kras.ru/availableReports/report/9",
     "pdf_url": "https://govreport.sfu-kras.ru/uploads/GO_1900_sovremennyj_5a96ff0e1f.pdf",
     "pdf_original_url": "https://govreport.sfu-kras.ru/uploads/GO_1900_drevnij_b81d64074b.pdf",
-    "text_path": "data/reports_txt/1900_1900_отчет_о_состоянии_енисейской_губернии.txt"
+    "text_path": "data/raw/reports_txt/1900_1900_отчет_о_состоянии_енисейской_губернии.txt"
   },
   {
     "report_id": 10,
@@ -81,7 +81,7 @@
     "report_url": "https://govreport.sfu-kras.ru/availableReports/report/10",
     "pdf_url": "https://govreport.sfu-kras.ru/uploads/GO_1864_sovremennyj_40cd37ef9a.pdf",
     "pdf_original_url": "https://govreport.sfu-kras.ru/uploads/Otchet_gubernatora_za_1864_god_5c0b0e4b89.pdf",
-    "text_path": "data/reports_txt/1864_1864_копия_с_всеподданнейшего_отчета_военного_губернатора_г_красноярска_и_енисейского_гражданского_губернатора_о_со.txt"
+    "text_path": "data/raw/reports_txt/1864_1864_копия_с_всеподданнейшего_отчета_военного_губернатора_г_красноярска_и_енисейского_гражданского_губернатора_о_со.txt"
   },
   {
     "report_id": 11,
@@ -93,7 +93,7 @@
     "report_url": "https://govreport.sfu-kras.ru/availableReports/report/11",
     "pdf_url": "https://govreport.sfu-kras.ru/uploads/GO_1868_sovremennyj_e3b58bbdd7.pdf",
     "pdf_original_url": "https://govreport.sfu-kras.ru/uploads/Otchet_gubernatoraza_1868_doref_e0d4ada723.pdf",
-    "text_path": "data/reports_txt/1868_1868_отчет_о_состоянии_енисейской_губернии.txt"
+    "text_path": "data/raw/reports_txt/1868_1868_отчет_о_состоянии_енисейской_губернии.txt"
   },
   {
     "report_id": 12,
@@ -105,7 +105,7 @@
     "report_url": "https://govreport.sfu-kras.ru/availableReports/report/12",
     "pdf_url": "https://govreport.sfu-kras.ru/uploads/GO_1869_sovremennyj_ab51f5046a.pdf",
     "pdf_original_url": "https://govreport.sfu-kras.ru/uploads/Otchet_gubernatora_za_1869_god_916f066a93.pdf",
-    "text_path": "data/reports_txt/1869_1869_отчет_о_состоянии_енисейской_губернии.txt"
+    "text_path": "data/raw/reports_txt/1869_1869_отчет_о_состоянии_енисейской_губернии.txt"
   },
   {
     "report_id": 13,
@@ -117,7 +117,7 @@
     "report_url": "https://govreport.sfu-kras.ru/availableReports/report/13",
     "pdf_url": "https://govreport.sfu-kras.ru/uploads/GO_1894_sovremennyj_f42c4d0f1c.pdf",
     "pdf_original_url": "https://govreport.sfu-kras.ru/uploads/Otchet_gubernatora_za_1894_27f9575e91.pdf",
-    "text_path": "data/reports_txt/1894_1894_отчет_о_состоянии_енисейской_губернии.txt"
+    "text_path": "data/raw/reports_txt/1894_1894_отчет_о_состоянии_енисейской_губернии.txt"
   },
   {
     "report_id": 14,
@@ -129,7 +129,7 @@
     "report_url": "https://govreport.sfu-kras.ru/availableReports/report/14",
     "pdf_url": "https://govreport.sfu-kras.ru/uploads/GO_1867_sovremennyj_fb40afbf2d.pdf",
     "pdf_original_url": "https://govreport.sfu-kras.ru/uploads/GO_1867_drevnij_fc8df415bb.pdf",
-    "text_path": "data/reports_txt/1867_1867_отчет_о_состоянии_енисейской_губернии.txt"
+    "text_path": "data/raw/reports_txt/1867_1867_отчет_о_состоянии_енисейской_губернии.txt"
   },
   {
     "report_id": 15,
@@ -141,7 +141,7 @@
     "report_url": "https://govreport.sfu-kras.ru/availableReports/report/15",
     "pdf_url": "https://govreport.sfu-kras.ru/uploads/GO_1871_sovremennyj_96b2f23b2f.pdf",
     "pdf_original_url": "https://govreport.sfu-kras.ru/uploads/GO_1871_dr_1ef459af23.pdf",
-    "text_path": "data/reports_txt/1871_1871_отчет_енисейского_губернатора.txt"
+    "text_path": "data/raw/reports_txt/1871_1871_отчет_енисейского_губернатора.txt"
   },
   {
     "report_id": 16,
@@ -153,7 +153,7 @@
     "report_url": "https://govreport.sfu-kras.ru/availableReports/report/16",
     "pdf_url": "https://govreport.sfu-kras.ru/uploads/GO_1877_sovremennyj_5eea3240c3.pdf",
     "pdf_original_url": "https://govreport.sfu-kras.ru/uploads/GO_1877_doreformennyj_624035ce18.pdf",
-    "text_path": "data/reports_txt/1877_1877_отчет_енисейского_губернатора.txt"
+    "text_path": "data/raw/reports_txt/1877_1877_отчет_енисейского_губернатора.txt"
   },
   {
     "report_id": 17,
@@ -165,7 +165,7 @@
     "report_url": "https://govreport.sfu-kras.ru/availableReports/report/17",
     "pdf_url": "https://govreport.sfu-kras.ru/uploads/GO_1878_sovremennyj_1096a8459b.pdf",
     "pdf_original_url": "https://govreport.sfu-kras.ru/uploads/GO_1878_doreformennyj_0f0cf4d216.pdf",
-    "text_path": "data/reports_txt/1878_1878_отчет_енисейского_губернатора.txt"
+    "text_path": "data/raw/reports_txt/1878_1878_отчет_енисейского_губернатора.txt"
   },
   {
     "report_id": 18,
@@ -177,7 +177,7 @@
     "report_url": "https://govreport.sfu-kras.ru/availableReports/report/18",
     "pdf_url": "https://govreport.sfu-kras.ru/uploads/GO_1882_sovremennyj_11_03_2025_7354b9f114.pdf",
     "pdf_original_url": "https://govreport.sfu-kras.ru/uploads/GO_1882_drevnij_09_03_2025_2e47fe5d30.pdf",
-    "text_path": "data/reports_txt/1882_1882_всеподданнейший_отчет_начальника_енисейской_губернии.txt"
+    "text_path": "data/raw/reports_txt/1882_1882_всеподданнейший_отчет_начальника_енисейской_губернии.txt"
   },
   {
     "report_id": 19,
@@ -189,7 +189,7 @@
     "report_url": "https://govreport.sfu-kras.ru/availableReports/report/19",
     "pdf_url": "https://govreport.sfu-kras.ru/uploads/GO_1884_sovremennyj_b1d6b67d5e.pdf",
     "pdf_original_url": "https://govreport.sfu-kras.ru/uploads/GO_1884_drevnij_28_01_31dfa692e8.pdf",
-    "text_path": "data/reports_txt/1884_1884_всеподданнейший_отчет_начальника_енисейской_губернии.txt"
+    "text_path": "data/raw/reports_txt/1884_1884_всеподданнейший_отчет_начальника_енисейской_губернии.txt"
   },
   {
     "report_id": 20,
@@ -201,7 +201,7 @@
     "report_url": "https://govreport.sfu-kras.ru/availableReports/report/20",
     "pdf_url": "https://govreport.sfu-kras.ru/uploads/GO_1897_sovremennyj_24_01_fe50b11652.pdf",
     "pdf_original_url": "https://govreport.sfu-kras.ru/uploads/GO_1897_drevnij_5d0e7b7171.pdf",
-    "text_path": "data/reports_txt/1897_1897_всеподданнейший_отчет_о_состоянии_енисейской_губернии.txt"
+    "text_path": "data/raw/reports_txt/1897_1897_всеподданнейший_отчет_о_состоянии_енисейской_губернии.txt"
   },
   {
     "report_id": 21,
@@ -213,7 +213,7 @@
     "report_url": "https://govreport.sfu-kras.ru/availableReports/report/21",
     "pdf_url": "https://govreport.sfu-kras.ru/uploads/GO_1898_sovremennyj_12_02_25_822648a32f.pdf",
     "pdf_original_url": "https://govreport.sfu-kras.ru/uploads/GO_1898_drevnij_12_02_25_eea43421c7.pdf",
-    "text_path": "data/reports_txt/1898_1898_всеподданнейший_отчет_енисейского_губернатора.txt"
+    "text_path": "data/raw/reports_txt/1898_1898_всеподданнейший_отчет_енисейского_губернатора.txt"
   },
   {
     "report_id": 22,
@@ -225,7 +225,7 @@
     "report_url": "https://govreport.sfu-kras.ru/availableReports/report/22",
     "pdf_url": "https://govreport.sfu-kras.ru/uploads/GO_1901_sovremennyj_ddd35fea21.pdf",
     "pdf_original_url": "https://govreport.sfu-kras.ru/uploads/GO_1901_drevnij_1a2ad6bc37.pdf",
-    "text_path": "data/reports_txt/1901_1901_всеподданнейший_отчет_енисейского_губернатора.txt"
+    "text_path": "data/raw/reports_txt/1901_1901_всеподданнейший_отчет_енисейского_губернатора.txt"
   },
   {
     "report_id": 23,
@@ -237,7 +237,7 @@
     "report_url": "https://govreport.sfu-kras.ru/availableReports/report/23",
     "pdf_url": "https://govreport.sfu-kras.ru/uploads/GO_1902_sovremennyj_615872abb2.pdf",
     "pdf_original_url": "https://govreport.sfu-kras.ru/uploads/GO_1902_drevnij_b1feb8734b.pdf",
-    "text_path": "data/reports_txt/1902_1902_всеподданнейший_отчет_губернатора_енисейской_губернии.txt"
+    "text_path": "data/raw/reports_txt/1902_1902_всеподданнейший_отчет_губернатора_енисейской_губернии.txt"
   },
   {
     "report_id": 24,
@@ -249,7 +249,7 @@
     "report_url": "https://govreport.sfu-kras.ru/availableReports/report/24",
     "pdf_url": "https://govreport.sfu-kras.ru/uploads/GO_1870_dr_562e6f2176.pdf",
     "pdf_original_url": "https://govreport.sfu-kras.ru/uploads/GO_1870_dr_562e6f2176.pdf",
-    "text_path": "data/reports_txt/1870_1870_отчет_о_состоянии_енисейской_губернии.txt"
+    "text_path": "data/raw/reports_txt/1870_1870_отчет_о_состоянии_енисейской_губернии.txt"
   },
   {
     "report_id": 25,
@@ -261,7 +261,7 @@
     "report_url": "https://govreport.sfu-kras.ru/availableReports/report/25",
     "pdf_url": "https://govreport.sfu-kras.ru/uploads/GO_1872_dr_66d2044ae9.pdf",
     "pdf_original_url": "https://govreport.sfu-kras.ru/uploads/GO_1872_dr_66d2044ae9.pdf",
-    "text_path": "data/reports_txt/1872_1872_всеподданнейший_отчет_начальника_енисейской_губернии.txt"
+    "text_path": "data/raw/reports_txt/1872_1872_всеподданнейший_отчет_начальника_енисейской_губернии.txt"
   },
   {
     "report_id": 26,
@@ -273,7 +273,7 @@
     "report_url": "https://govreport.sfu-kras.ru/availableReports/report/26",
     "pdf_url": "https://govreport.sfu-kras.ru/uploads/GO_1885_drevnij_7af3ffd9b7.pdf",
     "pdf_original_url": "https://govreport.sfu-kras.ru/uploads/GO_1885_drevnij_7af3ffd9b7.pdf",
-    "text_path": "data/reports_txt/1885_1885_всеподданнейший_отчет_начальника_енисейской_губернии.txt"
+    "text_path": "data/raw/reports_txt/1885_1885_всеподданнейший_отчет_начальника_енисейской_губернии.txt"
   },
   {
     "report_id": 27,
@@ -285,7 +285,7 @@
     "report_url": "https://govreport.sfu-kras.ru/availableReports/report/27",
     "pdf_url": "https://govreport.sfu-kras.ru/uploads/GO_1889_drevnij_56f25fab99.pdf",
     "pdf_original_url": "https://govreport.sfu-kras.ru/uploads/GO_1889_drevnij_56f25fab99.pdf",
-    "text_path": "data/reports_txt/1889_1889_всеподданнейший_отчет_губернатора_енисейской_губернии.txt"
+    "text_path": "data/raw/reports_txt/1889_1889_всеподданнейший_отчет_губернатора_енисейской_губернии.txt"
   },
   {
     "report_id": 28,
@@ -297,7 +297,7 @@
     "report_url": "https://govreport.sfu-kras.ru/availableReports/report/28",
     "pdf_url": "https://govreport.sfu-kras.ru/uploads/1896_dr_6e8f7fa07f.pdf",
     "pdf_original_url": "https://govreport.sfu-kras.ru/uploads/1896_dr_6e8f7fa07f.pdf",
-    "text_path": "data/reports_txt/1896_1896_всеподданнейший_отчет_о_состоянии_енисейской_губернии.txt"
+    "text_path": "data/raw/reports_txt/1896_1896_всеподданнейший_отчет_о_состоянии_енисейской_губернии.txt"
   },
   {
     "report_id": 29,
@@ -309,7 +309,7 @@
     "report_url": "https://govreport.sfu-kras.ru/availableReports/report/29",
     "pdf_url": "https://govreport.sfu-kras.ru/uploads/GO_1899_drevnij_16_12_c2d2550503.pdf",
     "pdf_original_url": "https://govreport.sfu-kras.ru/uploads/GO_1899_drevnij_16_12_c2d2550503.pdf",
-    "text_path": "data/reports_txt/1899_1899_всеподданнейший_отчет_енисейского_губернатора.txt"
+    "text_path": "data/raw/reports_txt/1899_1899_всеподданнейший_отчет_енисейского_губернатора.txt"
   },
   {
     "report_id": 30,
@@ -321,7 +321,7 @@
     "report_url": "https://govreport.sfu-kras.ru/availableReports/report/30",
     "pdf_url": "https://govreport.sfu-kras.ru/uploads/GO_1841_sovremennyj_cb0b2c6a73.pdf",
     "pdf_original_url": "https://govreport.sfu-kras.ru/uploads/GO_1841_dr_24e5272412.pdf",
-    "text_path": "data/reports_txt/1841_1841_отчет_о_состоянии_енисейской_губернии.txt"
+    "text_path": "data/raw/reports_txt/1841_1841_отчет_о_состоянии_енисейской_губернии.txt"
   },
   {
     "report_id": 31,
@@ -333,7 +333,7 @@
     "report_url": "https://govreport.sfu-kras.ru/availableReports/report/31",
     "pdf_url": "https://govreport.sfu-kras.ru/uploads/GO_1852_sovremennyj_17_06_2025_1ec75ab361.pdf",
     "pdf_original_url": "https://govreport.sfu-kras.ru/uploads/GO_1852_drevnij_09_06_25_d1e8f6b39f.pdf",
-    "text_path": "data/reports_txt/1852_1852_отчет_енисейского_гражданского_губернатора.txt"
+    "text_path": "data/raw/reports_txt/1852_1852_отчет_енисейского_гражданского_губернатора.txt"
   },
   {
     "report_id": 32,
@@ -345,7 +345,7 @@
     "report_url": "https://govreport.sfu-kras.ru/availableReports/report/32",
     "pdf_url": "https://govreport.sfu-kras.ru/uploads/GO_1874_sovremennyj_e4d0614faa.pdf",
     "pdf_original_url": "https://govreport.sfu-kras.ru/uploads/GO_1874_doreformennyj_f54c6dd6bb.pdf",
-    "text_path": "data/reports_txt/1874_1874_отчет_енисейского_губернатора.txt"
+    "text_path": "data/raw/reports_txt/1874_1874_отчет_енисейского_губернатора.txt"
   },
   {
     "report_id": 33,
@@ -357,7 +357,7 @@
     "report_url": "https://govreport.sfu-kras.ru/availableReports/report/33",
     "pdf_url": "https://govreport.sfu-kras.ru/uploads/GO_1875_sovremennyj_af447c1e5b.pdf",
     "pdf_original_url": "https://govreport.sfu-kras.ru/uploads/GO_1875_doreformennyj_168d2febc5.pdf",
-    "text_path": "data/reports_txt/1875_1875_отчет_енисейского_гражданского_губернатора.txt"
+    "text_path": "data/raw/reports_txt/1875_1875_отчет_енисейского_гражданского_губернатора.txt"
   },
   {
     "report_id": 34,
@@ -369,7 +369,7 @@
     "report_url": "https://govreport.sfu-kras.ru/availableReports/report/34",
     "pdf_url": "https://govreport.sfu-kras.ru/uploads/GO_1876_sovremennyj_1fd2c66f53.pdf",
     "pdf_original_url": "https://govreport.sfu-kras.ru/uploads/GO_1876_doreformennyj_33cdbd6511.pdf",
-    "text_path": "data/reports_txt/1876_1876_отчет_енисейского_губернатора.txt"
+    "text_path": "data/raw/reports_txt/1876_1876_отчет_енисейского_губернатора.txt"
   },
   {
     "report_id": 35,
@@ -381,7 +381,7 @@
     "report_url": "https://govreport.sfu-kras.ru/availableReports/report/35",
     "pdf_url": "https://govreport.sfu-kras.ru/uploads/GO_1883_sovremennyj_9febed7bf7.pdf",
     "pdf_original_url": "https://govreport.sfu-kras.ru/uploads/GO_1883_drevnij_c68cb20a4d.pdf",
-    "text_path": "data/reports_txt/1883_1883_отчет_и_обзор_о_состоянии_енисейской_губернии.txt"
+    "text_path": "data/raw/reports_txt/1883_1883_отчет_и_обзор_о_состоянии_енисейской_губернии.txt"
   },
   {
     "report_id": 36,
@@ -393,6 +393,6 @@
     "report_url": "https://govreport.sfu-kras.ru/availableReports/report/36",
     "pdf_url": "https://govreport.sfu-kras.ru/uploads/GO_1895_sovremennyj_d6465ff1e3.pdf",
     "pdf_original_url": "https://govreport.sfu-kras.ru/uploads/1895_dr_dfed1a7d9e.pdf",
-    "text_path": "data/reports_txt/1895_1895_обзор_енисейской_губернии.txt"
+    "text_path": "data/raw/reports_txt/1895_1895_обзор_енисейской_губернии.txt"
   }
 ]
