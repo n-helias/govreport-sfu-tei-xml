@@ -3,11 +3,14 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import sys
 from collections import Counter
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, Iterable
 from xml.etree import ElementTree as ET
+
+from src.common.runio import add_output_args, check_input, check_output, write_run_log
 
 try:
     from natasha import DatesExtractor, Doc, MorphVocab, NewsEmbedding, NewsNERTagger, Segmenter
@@ -1723,52 +1726,55 @@ def build_document(config: DocumentConfig, natasha_models: NatashaModels | None)
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Build TEI XML from OCR plain text files with page break markers.")
-    parser.add_argument("--manifest", default="/content/govreport_manifest_all.json", help="Manifest JSON with text paths and metadata.")
-    parser.add_argument("--output-dir", default="tei_reports", help="Directory for generated TEI files.")
+    parser.add_argument("--manifest", default="data/metadata/govreport_manifest_all.json", help="Manifest JSON with text paths and metadata.")
+    parser.add_argument("--output-dir", default="data/interim/tei_build", help="Directory for generated TEI files.")
     parser.add_argument("--limit", type=int, default=0, help="Build only the first N documents.")
-    
-    # Добавляем аргумент для выбора конкретного номера (индекса)
-    # По умолчанию -1, что значит "не выбрано". В дефолт пишем номер вашего документа, например документ за 1900 год - дефолт=5(можно посмотреть в манифесте, какой индекс у нужного документа)
+    # Индекс записи манифеста (с 0); -1 — все документы.
     parser.add_argument("--doc-index", type=int, default=-1, help="Process only one specific document index (0-based).")
-    
     parser.add_argument(
         "--use-natasha",
         action="store_true",
         help="Enable strict Natasha NER for persName/orgName/placeName/date (with rule-based fallback).",
     )
-    args, _ = parser.parse_known_args()
-    return args
+    add_output_args(parser)
+    return parser.parse_args()
 
 
 def main() -> None:
     args = parse_args()
-    configs = load_document_configs(Path(args.manifest), Path(args.output_dir))
+    manifest = check_input(Path(args.manifest))
+    configs = load_document_configs(manifest, Path(args.output_dir))
 
     # --- ЛОГИКА ВЫБОРА ДОКУМЕНТОВ ---
     if args.doc_index != -1:
-        # Если указан конкретный индекс, берем только его
         if 0 <= args.doc_index < len(configs):
             print(f"[info] Targeting single document index: {args.doc_index}")
             configs = [configs[args.doc_index]]
         else:
-            print(f"[error] Index {args.doc_index} is out of range. Total documents: {len(configs)}")
-            return
+            sys.exit(f"[error] Index {args.doc_index} is out of range. Total documents: {len(configs)}")
     elif args.limit > 0:
-        # Если индекса нет, но есть лимит — берем срез
         configs = configs[: args.limit]
     # -------------------------------
 
     natasha_models = get_natasha_models(args.use_natasha)
     if args.use_natasha and natasha_models is None:
-        print("[warn] Natasha is unavailable; fallback to rule-based mode.", flush=True)
+        # Раньше здесь был молчаливый откат на правила; теперь это ошибка, чтобы не подменить конфигурацию.
+        sys.exit("[error] Natasha is unavailable; install requirements.txt or run without --use-natasha.")
 
+    outputs = [check_output(config.output_xml, args) for config in configs]
     for config in configs:
         tree = build_document(config, natasha_models=natasha_models)
-        config.output_xml.parent.mkdir(parents=True, exist_ok=True)
         ET.indent(tree, space="  ")
         tree.write(config.output_xml, encoding="utf-8", xml_declaration=True)
         print(f"[ok] {config.output_xml}")
 
+    if outputs:
+        write_run_log(
+            outputs,
+            [manifest, *[config.source_txt for config in configs]],
+            {"doc_index": args.doc_index, "limit": args.limit, "use_natasha": args.use_natasha},
+        )
+
+
 if __name__ == "__main__":
     main()
-

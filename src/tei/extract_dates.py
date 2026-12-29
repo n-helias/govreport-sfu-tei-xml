@@ -1,3 +1,6 @@
+import argparse
+
+from src.common.runio import add_output_args, check_input, check_output, write_run_log
 import lxml.etree as ET
 import csv
 import os
@@ -46,10 +49,19 @@ def export_dates_to_csv(input_xml, output_csv, output_xml_with_ids):
     print(f"1. CSV для редактирования: {output_csv}")
     print(f"2. XML с ID (рабочий): {output_xml_with_ids}")
 
-# ПУТИ
-path = r"C:\Users\vladimir\Desktop\TEI\govreport-sfu-tei-xml\tei_reports_with_tables_formation\1851_report"
-input_f = os.path.join(path, "1851_final_marked.xml")
-out_csv = os.path.join(path, "dates_table.csv")
-out_xml = os.path.join(path, "1851_with_ids.xml")
 
-export_dates_to_csv(input_f, out_csv, out_xml)
+def main():
+    parser = argparse.ArgumentParser(description="Проставить xml:id датам и выгрузить их в CSV для ручного сопоставления с событиями.")
+    parser.add_argument("--input-xml", required=True)
+    parser.add_argument("--output-csv", required=True)
+    parser.add_argument("--output-xml", required=True, help="XML с проставленными xml:id дат.")
+    add_output_args(parser)
+    args = parser.parse_args()
+    inp = check_input(args.input_xml)
+    out_csv, out_xml = check_output(args.output_csv, args), check_output(args.output_xml, args)
+    export_dates_to_csv(inp, out_csv, out_xml)
+    write_run_log([out_csv, out_xml], [inp])
+
+
+if __name__ == "__main__":
+    main()

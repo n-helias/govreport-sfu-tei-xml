@@ -1,3 +1,6 @@
+import argparse
+
+from src.common.runio import add_output_args, check_input, check_output, write_run_log
 import lxml.etree as ET
 import csv
 import os
@@ -63,11 +66,19 @@ def inject_entities_back(working_dir, xml_input, csv_input, xml_output):
     print(f"Обновлено вхождений в тексте: {count_updated}")
     print(f"Файл сохранен: {xml_output_path}")
 
-# --- НАСТРОЙКИ ПУТЕЙ ---
-working_directory = r"C:\Users\vladimir\Desktop\TEI\govreport-sfu-tei-xml\tei_reports_with_tables_formation\1851_report"
-input_xml = "1851_report_tei_with_csv_links.xml" 
-input_csv = "entities_list_1851.csv" # Тот файл, который ты заполнил
-output_xml = "1851_final_marked.xml" # Итоговый файл
 
-# ЗАПУСК
-inject_entities_back(working_directory, input_xml, input_csv, output_xml)
+def main():
+    parser = argparse.ArgumentParser(description="Перенести type/subtype из заполненного CSV в элементы сущностей XML.")
+    parser.add_argument("--input-xml", required=True)
+    parser.add_argument("--types-csv", required=True, help="CSV, заполненный по выходу extract_entity_types.")
+    parser.add_argument("--output-xml", required=True)
+    add_output_args(parser)
+    args = parser.parse_args()
+    xml_in, csv_in = check_input(args.input_xml), check_input(args.types_csv)
+    out = check_output(args.output_xml, args)
+    inject_entities_back("", str(xml_in.resolve()), str(csv_in.resolve()), str(out))
+    write_run_log([out], [xml_in, csv_in])
+
+
+if __name__ == "__main__":
+    main()

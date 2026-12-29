@@ -1,21 +1,16 @@
+import argparse
 import lxml.etree as ET
 import json
 import os
+
+from pathlib import Path
+
+from src.common.runio import add_output_args, check_input, check_output, write_run_log
 from collections import Counter
 
-# ПУТИ К ВАШИМ ФАЙЛАМ
-file_1851 = r"C:\Users\vladimir\Desktop\TEI\govreport-sfu-tei-xml\tei_reports_with_tables_formation\1851_report\1851_final_injected.xml"
-file_1828 = r"C:\Users\vladimir\Desktop\TEI\govreport-sfu-tei-xml\tei_reports_with_tables_formation\1828_report\1828_final_marked.xml"
-
-config = [
-    {"path": file_1851, "short_name": "1851_report.xml"},
-    {"path": file_1828, "short_name": "1828_report.xml"}
-]
-
-output_json = r"C:\Users\vladimir\Desktop\entities_authority.json"
 ns = {'tei': 'http://www.tei-c.org/ns/1.0', 'xml': 'http://www.w3.org/XML/1998/namespace'}
 
-def get_entity_data():
+def get_entity_data(config):
     results = {
         "persons": [],
         "places": {},
@@ -113,12 +108,23 @@ def get_entity_data():
     return results
 
 def main():
-    data = get_entity_data()
-    
-    with open(output_json, 'w', encoding='utf-8') as f:
+    parser = argparse.ArgumentParser(description="Собрать authority-файл JSON из standOff размеченных отчётов.")
+    parser.add_argument("--input-xml", nargs="+", required=True, help="Пары ПУТЬ=ИМЯ или просто пути (имя = имя файла).")
+    parser.add_argument("--output-json", required=True)
+    add_output_args(parser)
+    args = parser.parse_args()
+    config = []
+    for item in args.input_xml:
+        path, _, short = item.partition("=")
+        check_input(path)
+        config.append({"path": path, "short_name": short or Path(path).name})
+    out = check_output(args.output_json, args)
+    data = get_entity_data(config)
+    with open(out, 'w', encoding='utf-8') as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
-    
-    print(f"\nГотово! JSON файл создан: {output_json}")
+    print(f"\nГотово! JSON файл создан: {out}")
+    write_run_log([out], [Path(c["path"]) for c in config])
+
 
 if __name__ == "__main__":
     main()

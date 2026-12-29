@@ -4,8 +4,11 @@
 и собирает все источники для каждой уникальной сущности
 """
 
+import argparse
 import json
 from collections import defaultdict
+
+from src.common.runio import add_output_args, check_input, check_output, write_run_log
 
 def deduplicate_entities(entities):
     """Объединяет сущности с одинаковыми именами"""
@@ -29,8 +32,15 @@ def deduplicate_entities(entities):
     return unique_entities
 
 def main():
+    parser = argparse.ArgumentParser(description="Объединить места и организации с одинаковыми именами (персоны не объединяются).")
+    parser.add_argument("--input-json", required=True, help="Выход extract_entities.")
+    parser.add_argument("--output-json", required=True)
+    add_output_args(parser)
+    args = parser.parse_args()
+    inp = check_input(args.input_json)
+    output_file = check_output(args.output_json, args)
     # Загружаем исходные данные
-    with open('/home/vladimir/.openclaw/workspace/entities_extracted.json', 'r', encoding='utf-8') as f:
+    with open(inp, 'r', encoding='utf-8') as f:
         data = json.load(f)
     
     print("Дедупликация сущностей...")
@@ -59,7 +69,6 @@ def main():
     }
     
     # Сохраняем результат
-    output_file = '/home/vladimir/.openclaw/workspace/entities_deduplicated.json'
     with open(output_file, 'w', encoding='utf-8') as f:
         json.dump(deduplicated, f, ensure_ascii=False, indent=2)
     
@@ -77,6 +86,7 @@ def main():
     print(f"\n{'='*60}")
     print(f"Результат сохранён в: {output_file}")
     print(f"{'='*60}")
+    write_run_log([output_file], [inp])
 
 if __name__ == '__main__':
     main()

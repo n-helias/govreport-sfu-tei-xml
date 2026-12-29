@@ -1,25 +1,20 @@
 # Запуск конвейера GovReport
 
-Отдельная инструкция по запуску конвейера OCR → TEI → сущности → даты и события → authority. Поведение скриптов при структурной реорганизации не менялось: часть исторических файлов требует ручной настройки путей.
+Отдельная инструкция по запуску конвейера OCR → TEI → сущности → даты и события → authority. С задачи 0.3 (`results/reports/R-03.md`) все 8 скриптов принимают пути аргументами командной строки и запускаются как модули из корня репозитория: `python -m src.<пакет>.<скрипт>`.
 
 ## 1. Подготовить среду
 
 ### Вариант A — локальный Python
 
-Требуется Python 3.10+.
+Требуется Python 3.11: Natasha 1.6.0 зависит от pymorphy2 0.9.1, которому нужен `pkg_resources` (`setuptools<81`); на Python 3.15 и без `setuptools` словари не загружаются. Версии закреплены в `requirements.txt`.
 
 ```bash
-python3 -m venv .venv
-source .venv/bin/activate
-python3 -m pip install lxml natasha
+uv venv -p 3.11 .venv            # или python3.11 -m venv .venv
+uv pip install -p .venv/bin/python -r requirements.txt
+.venv/bin/python -m tests.smoke_test
 ```
 
-Дальнейшие команды выполняются от корня репозитория. Зафиксируйте версии для отчёта о прогоне:
-
-```bash
-python3 --version
-python3 -m pip show lxml natasha
-```
+Smoke-тест пишет только в `data/interim/smoke/` и проверяет, что генератор даёт тот же XML, что исходная версия кода, а остальные скрипты запускаются и создают журналы прогона.
 
 ### Вариант B — Google Colab
 
@@ -28,7 +23,7 @@ python3 -m pip show lxml natasha
 ```python
 !git clone https://github.com/n-helias/govreport-sfu-tei-xml.git
 %cd govreport-sfu-tei-xml
-!python -m pip install lxml natasha
+!python -m pip install -r requirements.txt
 ```
 
 Если версия находится только локально, загрузите её в Colab или подключите Google Drive и перейдите в корень проекта. Коммит и push для запуска не требуются. После отключения Colab не сохранённые файлы исчезают, поэтому результаты нужно скачать или перенести на Drive.
@@ -51,40 +46,34 @@ print(f"Записей: {len(manifest)}; отсутствующих TXT: {len(mi
 
 ## 3. Запустить базовый генератор TEI
 
-Действующий генератор — `src/tei/build_sample_tei.py`; прежние версии сохранены в `src/tei/legacy/`.
-
 ```bash
-python3 src/tei/build_sample_tei.py --manifest data/metadata/govreport_manifest_all.json --output-dir data/interim/tei --doc-index 0 --use-natasha
-```
-
-В ноутбуке Colab перед командой ставится `!`:
-
-```python
-!python src/tei/build_sample_tei.py --manifest data/metadata/govreport_manifest_all.json --output-dir data/interim/tei --doc-index 0 --use-natasha
+.venv/bin/python -m src.tei.build_sample_tei --doc-index 4 --use-natasha --output-dir data/interim/tei_build
 ```
 
 Параметры:
 
-- `--doc-index 0` — пример нулевого индекса записи манифеста; выберите индекс нужного отчёта;
-- `--use-natasha` — NER Natasha с предусмотренным скриптом правиловым дополнением;
-- `--output-dir data/interim/tei` — пробный результат, не перезаписывающий `data/processed/tei/automatic/`;
-- без `--doc-index` обрабатываются все записи; `--limit N` ограничивает их количество.
+- `--manifest` — по умолчанию `data/metadata/govreport_manifest_all.json`;
+- `--doc-index N` — индекс записи манифеста с 0 (4 — отчёт 1828 года); без него обрабатываются все записи; `--limit N` ограничивает их количество;
+- `--use-natasha` — NER Natasha с правиловым дополнением; если Natasha не загружается, скрипт завершается ошибкой, а не переходит молча на одни правила;
+- `--output-dir` — по умолчанию `data/interim/tei_build`.
 
-## 4. Настроить последующие скрипты
+## 4. Последующие скрипты
 
-Эти скрипты перенесены без изменения кода. Перед запуском замените в них абсолютные пути прежнего компьютера на пути внутри `data/interim/<год>/` или рабочей папки отчёта.
-
-| Этап | Скрипт | Настраиваемые переменные |
+| Этап | Команда | Аргументы |
 |---|---|---|
-| Выгрузка сущностей для классификации | `src/tei/extract_entity_types.py` | `working_directory`, `input_file`, `output_file` |
-| Возврат `type` и `subtype` в XML | `src/tei/inject_entity_types.py` | `working_directory`, `input_xml`, `input_csv`, `output_xml` |
-| Выгрузка дат и простановка `xml:id` | `src/tei/extract_dates.py` | `path`, `input_f`, `out_csv`, `out_xml` |
-| Возврат `event_ref` в XML | `src/tei/inject_dates.py` | `xml_path`, `csv_path`, `output_path` |
-| Извлечение сущностей из `standOff` | `src/entities/extract_entities.py` | `reports_dir`, `output_file` |
-| Дедупликация мест и организаций | `src/entities/deduplicate_entities.py` | входной JSON в `main()`, `output_file` |
-| Authority-файл | `src/entities/build_authority.py` | `file_1851`, `file_1828`, `output_json` |
+| Выгрузка сущностей для классификации | `python -m src.tei.extract_entity_types` | `--input-xml`, `--output-csv` |
+| Возврат `type` и `subtype` в XML | `python -m src.tei.inject_entity_types` | `--input-xml`, `--types-csv`, `--output-xml` |
+| Выгрузка дат и простановка `xml:id` | `python -m src.tei.extract_dates` | `--input-xml`, `--output-csv`, `--output-xml` |
+| Возврат `event_ref` в XML | `python -m src.tei.inject_dates` | `--input-xml`, `--dates-csv`, `--output-xml` |
+| Извлечение сущностей из `standOff` | `python -m src.entities.extract_entities` | `--reports-dir`, `--output-json` |
+| Дедупликация мест и организаций | `python -m src.entities.deduplicate_entities` | `--input-json`, `--output-json` |
+| Authority-файл | `python -m src.entities.build_authority` | `--input-xml ПУТЬ[=ИМЯ] ...`, `--output-json` |
 
-Не запускайте скрипты с непроверенными прежними путями: они могут создать файл не в том каталоге или перезаписать существующий результат.
+Общие правила всех скриптов (`src/common/runio.py`):
+
+- запись в `data/raw/`, `data/processed/tei/automatic/` и `data/processed/tei/reports/` отклоняется без флага `--allow-protected`;
+- существующий выходной файл не перезаписывается без `--overwrite`;
+- рядом с первым выходом создаётся `<выход>.run.json`: команда, дата, коммит и признак незакоммиченных изменений, версии Python, `natasha`, `lxml`, параметры, пути и sha256 входов и выходов.
 
 ## 5. Порядок ручной доработки отчёта
 
@@ -109,14 +98,7 @@ data/processed/tei/reports/<год>_report/
 
 ## 6. Сохранить прогон
 
-Вместе с результатом зафиксируйте:
-
-- отчёт и `--doc-index`;
-- полную команду и дату запуска;
-- версии Python, `lxml`, `natasha` и использованной модели;
-- входные и выходные пути;
-- ручные CSV с классификацией сущностей и событий;
-- предупреждения и список проверок, которые ещё нужно выполнить.
+Команда, дата, версии и контрольные суммы сохраняются автоматически в `*.run.json`. Вручную рядом с результатом нужно сохранить только ручные CSV с классификацией сущностей и событий, а также предупреждения и список ещё не выполненных проверок.
 
 Пробные результаты остаются в `data/interim/`, итоговый отчёт задачи — в `results/reports/`, ход работ — в `docs/journal.md`. Коммит и push выполняются только по явному поручению пользователя.
 

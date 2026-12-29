@@ -5,10 +5,13 @@
 """
 
 import xml.etree.ElementTree as ET
+import argparse
 import json
 import os
 from pathlib import Path
 from collections import defaultdict
+
+from src.common.runio import add_output_args, check_input, check_output, write_run_log
 
 # Namespace для TEI
 TEI_NS = {'tei': 'http://www.tei-c.org/ns/1.0'}
@@ -73,8 +76,13 @@ def extract_entities_from_file(xml_path):
         return None
 
 def main():
-    # Путь к директории с отчётами
-    reports_dir = Path('/home/vladimir/.openclaw/workspace/govreport-sfu-tei-xml/tei_reports_with_tables_formation')
+    parser = argparse.ArgumentParser(description="Извлечь сущности из standOff всех XML в каталоге (рекурсивно).")
+    parser.add_argument("--reports-dir", required=True)
+    parser.add_argument("--output-json", required=True)
+    add_output_args(parser)
+    args = parser.parse_args()
+    reports_dir = check_input(Path(args.reports_dir))
+    output_file = check_output(args.output_json, args)
     
     # Собираем все сущности
     all_entities = {
@@ -89,7 +97,7 @@ def main():
     }
     
     # Проходим по всем XML файлам
-    xml_files = list(reports_dir.rglob('*.xml'))
+    xml_files = sorted(reports_dir.rglob('*.xml'))
     all_entities['metadata']['total_files'] = len(xml_files)
     
     for xml_file in xml_files:
@@ -119,7 +127,6 @@ def main():
             all_entities['metadata']['files'].append(source_info)
     
     # Сохраняем результат
-    output_file = Path('/home/vladimir/.openclaw/workspace/entities_extracted.json')
     with open(output_file, 'w', encoding='utf-8') as f:
         json.dump(all_entities, f, ensure_ascii=False, indent=2)
     
@@ -131,6 +138,7 @@ def main():
     print(f"Извлечено организаций: {len(all_entities['organizations'])}")
     print(f"\nРезультат сохранён в: {output_file}")
     print(f"{'='*60}")
+    write_run_log([output_file], xml_files, {"reports_dir": str(reports_dir)})
 
 if __name__ == '__main__':
     main()

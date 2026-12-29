@@ -1,3 +1,6 @@
+import argparse
+
+from src.common.runio import add_output_args, check_input, check_output, write_run_log
 import lxml.etree as ET
 import csv
 import os
@@ -58,11 +61,18 @@ def extract_entities(working_dir, input_filename, output_filename):
     except Exception as e:
         print(f"Ошибка при записи CSV: {e}")
 
-# --- НАСТРОЙКИ ПУТЕЙ ---
-# Используем префикс r перед строкой, чтобы Windows-путь с бэкслешами \ читался корректно
-working_directory = r"C:\Users\vladimir\Desktop\TEI\govreport-sfu-tei-xml\tei_reports_with_tables_formation\1851_report"
-input_file = "1851_report_tei_with_csv_links.xml"
-output_file = "entities_list_1851.csv"
 
-# ЗАПУСК
-extract_entities(working_directory, input_file, output_file)
+def main():
+    parser = argparse.ArgumentParser(description="Выгрузить уникальные сущности XML в CSV для ручной классификации type/subtype.")
+    parser.add_argument("--input-xml", required=True)
+    parser.add_argument("--output-csv", required=True)
+    add_output_args(parser)
+    args = parser.parse_args()
+    inp = check_input(args.input_xml)
+    out = check_output(args.output_csv, args)
+    extract_entities(str(inp.parent.resolve()), str(inp.resolve()), str(out))
+    write_run_log([out], [inp])
+
+
+if __name__ == "__main__":
+    main()
