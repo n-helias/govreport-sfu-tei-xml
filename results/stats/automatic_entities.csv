@@ -1,0 +1,11 @@
+type,subtype,count
+DATE,natasha,7232
+DATE,regex-fallback,152
+LOC,context-place-fallback,4189
+LOC,heuristic-dictionary,14408
+LOC,natasha,10
+LOC,natasha-context-place,624
+ORG,heuristic-dictionary,419
+ORG,natasha,9
+PER,natasha,1520
+PER,title-fallback,1

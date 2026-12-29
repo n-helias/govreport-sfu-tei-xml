@@ -1,0 +1,36 @@
+{
+  "reports": 33,
+  "year_min": 1828,
+  "year_max": 1902,
+  "distinct_years": 33,
+  "pages_manifest_total": 5161,
+  "pages_txt_total": 4509,
+  "pages_mismatch_reports": 25,
+  "empty_pages_txt_total": 78,
+  "words_total": 954807,
+  "chars_total": 6055607,
+  "text_type": {
+    "Рукописный": 18,
+    "Печатный": 15
+  },
+  "source": {
+    "Президентская библиотека": 1,
+    "РГИА": 8,
+    "Исторический архив Иркутской области": 17,
+    "ГАКК": 7
+  },
+  "auto_entities": {
+    "PER": 1521,
+    "LOC": 19231,
+    "ORG": 428,
+    "DATE": 7384
+  },
+  "events": {
+    "data/processed/tei/reports/1851_report/1851_final_injected.xml": 76
+  },
+  "authority": {
+    "persons": 177,
+    "places": 36,
+    "organizations": 46
+  }
+}
