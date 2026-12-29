@@ -1,0 +1,1083 @@
+{
+  "stats": {
+    "manifest_records": 33,
+    "xml_files": 53,
+    "xml_ok": 50,
+    "local_refs": 26292,
+    "nonlocal_refs": 128,
+    "local_targets": 1040,
+    "csv_checked": 691
+  },
+  "by_check": {
+    "X3": 17,
+    "X4": 193,
+    "X1": 3
+  },
+  "findings": [
+    {
+      "check": "X3",
+      "file": "data/processed/tei/reports/1828_report/1828_final_marked.xml",
+      "detail": "@ref=#gospodin_irkutsk не разрешается (1 раз)"
+    },
+    {
+      "check": "X3",
+      "file": "data/processed/tei/reports/1828_report/1828_final_marked.xml",
+      "detail": "@ref=#pers_enisei_gub не разрешается (2 раз)"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/1851_final_injected.xml",
+      "detail": "@target не найден: GO_1851_sovremennyj_8a336fc6b0.pdf"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/1851_final_injected.xml",
+      "detail": "@target не найден: Otchet_gubernatora_za_1851_doreform_4721c44581.pdf"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml",
+      "detail": "@target не найден: GO_1851_sovremennyj_8a336fc6b0.pdf"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml",
+      "detail": "@target не найден: Otchet_gubernatora_za_1851_doreform_4721c44581.pdf"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml",
+      "detail": "@target не найден: tables/table1.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml",
+      "detail": "@target не найден: tables/table2.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml",
+      "detail": "@target не найден: tables/table3.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml",
+      "detail": "@target не найден: tables/table32-33.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml",
+      "detail": "@target не найден: tables/table34-35.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml",
+      "detail": "@target не найден: tables/table36-37.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml",
+      "detail": "@target не найден: tables/table38-39.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml",
+      "detail": "@target не найден: tables/table40-41.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml",
+      "detail": "@target не найден: tables/table42-43.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml",
+      "detail": "@target не найден: tables/table44-45.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml",
+      "detail": "@target не найден: tables/table46-47.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml",
+      "detail": "@target не найден: tables/table48-49.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml",
+      "detail": "@target не найден: tables/table50-51.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml",
+      "detail": "@target не найден: tables/table52-53.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml",
+      "detail": "@target не найден: tables/table54-55.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml",
+      "detail": "@target не найден: tables/table56-57.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml",
+      "detail": "@target не найден: tables/table58-59.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml",
+      "detail": "@target не найден: tables/table60-61.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml",
+      "detail": "@target не найден: tables/table62-63.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml",
+      "detail": "@target не найден: tables/table64-65.csv"
+    },
+    {
+      "check": "X3",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml",
+      "detail": "@ref=#year_1851_general не разрешается (17 раз)"
+    },
+    {
+      "check": "X3",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml",
+      "detail": "@ref=#event_report_process не разрешается (12 раз)"
+    },
+    {
+      "check": "X3",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml",
+      "detail": "@ref=#year_1845_general не разрешается (1 раз)"
+    },
+    {
+      "check": "X3",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml",
+      "detail": "@ref=#year_1850_general не разрешается (14 раз)"
+    },
+    {
+      "check": "X3",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml",
+      "detail": "@ref=#year_1849_general не разрешается (2 раз)"
+    },
+    {
+      "check": "X3",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml",
+      "detail": "@ref=#event_admin_act не разрешается (8 раз)"
+    },
+    {
+      "check": "X3",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml",
+      "detail": "@ref=#event_health_issue не разрешается (7 раз)"
+    },
+    {
+      "check": "X3",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml",
+      "detail": "@ref=#year_1827_general не разрешается (1 раз)"
+    },
+    {
+      "check": "X3",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml",
+      "detail": "@ref=#year_1838_general не разрешается (1 раз)"
+    },
+    {
+      "check": "X3",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml",
+      "detail": "@ref=#year_1848_general не разрешается (1 раз)"
+    },
+    {
+      "check": "X3",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml",
+      "detail": "@ref=#year_1852_general не разрешается (1 раз)"
+    },
+    {
+      "check": "X3",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml",
+      "detail": "@ref=#year_1842_general не разрешается (1 раз)"
+    },
+    {
+      "check": "X3",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml",
+      "detail": "@ref=#event_disaster не разрешается (5 раз)"
+    },
+    {
+      "check": "X3",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml",
+      "detail": "@ref=#event_agriculture_cycle не разрешается (4 раз)"
+    },
+    {
+      "check": "X3",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml",
+      "detail": "@ref=#event_gold_mining не разрешается (1 раз)"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_with_ids.xml",
+      "detail": "@target не найден: GO_1851_sovremennyj_8a336fc6b0.pdf"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_with_ids.xml",
+      "detail": "@target не найден: Otchet_gubernatora_za_1851_doreform_4721c44581.pdf"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_with_ids.xml",
+      "detail": "@target не найден: tables/table1.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_with_ids.xml",
+      "detail": "@target не найден: tables/table2.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_with_ids.xml",
+      "detail": "@target не найден: tables/table3.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_with_ids.xml",
+      "detail": "@target не найден: tables/table32-33.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_with_ids.xml",
+      "detail": "@target не найден: tables/table34-35.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_with_ids.xml",
+      "detail": "@target не найден: tables/table36-37.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_with_ids.xml",
+      "detail": "@target не найден: tables/table38-39.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_with_ids.xml",
+      "detail": "@target не найден: tables/table40-41.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_with_ids.xml",
+      "detail": "@target не найден: tables/table42-43.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_with_ids.xml",
+      "detail": "@target не найден: tables/table44-45.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_with_ids.xml",
+      "detail": "@target не найден: tables/table46-47.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_with_ids.xml",
+      "detail": "@target не найден: tables/table48-49.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_with_ids.xml",
+      "detail": "@target не найден: tables/table50-51.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_with_ids.xml",
+      "detail": "@target не найден: tables/table52-53.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_with_ids.xml",
+      "detail": "@target не найден: tables/table54-55.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_with_ids.xml",
+      "detail": "@target не найден: tables/table56-57.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_with_ids.xml",
+      "detail": "@target не найден: tables/table58-59.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_with_ids.xml",
+      "detail": "@target не найден: tables/table60-61.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_with_ids.xml",
+      "detail": "@target не найден: tables/table62-63.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1851_report/sub/1851_with_ids.xml",
+      "detail": "@target не найден: tables/table64-65.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table171.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table172.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table173.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table174.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table175.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table176.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table177.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table178.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table179.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table180.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table181.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table182.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table183.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table184.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table185.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table186.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table187.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table188.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table189.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table190.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table191.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table192.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table193.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table194.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table195.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table196.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table197.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table198.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table199.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table200.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table201.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table202.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table203.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table204.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table205.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table206.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table207.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table208.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table209.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table210.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table211.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table212.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table213.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table214.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table215.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table216.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table217.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table218.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table219.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table220.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table221.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table222.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table223.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table224.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table225.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table226.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table227.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table228.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table229.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table230.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "detail": "@target не найден: tables/table231.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "detail": "@target не найден: tables/table16.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "detail": "@target не найден: tables/table17.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "detail": "@target не найден: tables/table18.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "detail": "@target не найден: tables/table19.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "detail": "@target не найден: tables/table20.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "detail": "@target не найден: tables/table21.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "detail": "@target не найден: tables/table22.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "detail": "@target не найден: tables/table23.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "detail": "@target не найден: tables/table24.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "detail": "@target не найден: tables/table25.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "detail": "@target не найден: tables/table26.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "detail": "@target не найден: tables/table27.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "detail": "@target не найден: tables/table28.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "detail": "@target не найден: tables/table29.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "detail": "@target не найден: tables/table30.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "detail": "@target не найден: tables/table31.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "detail": "@target не найден: tables/table32.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "detail": "@target не найден: tables/table33.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "detail": "@target не найден: tables/table34.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "detail": "@target не найден: tables/table35.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "detail": "@target не найден: tables/table36.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "detail": "@target не найден: tables/table37.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "detail": "@target не найден: tables/table38.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "detail": "@target не найден: tables/table39.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "detail": "@target не найден: tables/table40.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "detail": "@target не найден: tables/table41.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "detail": "@target не найден: tables/table42.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "detail": "@target не найден: tables/table43.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "detail": "@target не найден: tables/table44.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "detail": "@target не найден: tables/table45.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "detail": "@target не найден: tables/table46.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "detail": "@target не найден: tables/table47.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "detail": "@target не найден: tables/table48.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "detail": "@target не найден: tables/table49.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "detail": "@target не найден: tables/table50.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "detail": "@target не найден: tables/table51.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "detail": "@target не найден: tables/table52.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "detail": "@target не найден: tables/table53.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "detail": "@target не найден: tables/table54.csv"
+    },
+    {
+      "check": "X1",
+      "file": "data/processed/tei/reports/1899_report/1899_final_marked.xml",
+      "detail": "Opening and ending tag mismatch: body line 222 and standOff, line 1507, column 12 (1899_final_marked.xml, line 1507)"
+    },
+    {
+      "check": "X1",
+      "file": "data/processed/tei/reports/1900_report/1900_final_injected.xml",
+      "detail": "ID d1 already defined, line 918, column 31 (1900_final_injected.xml, line 918)"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table105.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table106.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table107.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table108.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table109.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table110.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table111.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table112.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table113.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table114.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table115.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table116.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table117.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table118.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table119.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table120.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table121.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table122.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table123.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table124.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table125.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table126.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table127.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table128.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table129.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table130.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table131.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table132.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table133.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table134.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table135.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table136.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table137.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table138.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table139.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table140.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table141.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table142.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table143.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table144.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table145.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table146.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table147.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table148.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table149.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table150.csv"
+    },
+    {
+      "check": "X4",
+      "file": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "detail": "@target не найден: tables/table151.csv"
+    },
+    {
+      "check": "X1",
+      "file": "data/processed/tei/reports/1902_report/1902_1902_всеподданнейший_отчет_губернатора_енисейской_губернии.tei (1) (1).xml",
+      "detail": "Extra content at the end of the document, line 144, column 3 (1902_1902_всеподданнейший_отчет_губернатора_енисейской_губернии.tei (1) (1).xml, line 144)"
+    }
+  ]
+}

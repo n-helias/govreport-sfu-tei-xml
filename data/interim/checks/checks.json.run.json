@@ -1,0 +1,249 @@
+{
+  "command": "python /Users/helias/Projects/govreport-sfu-tei-xml/src/checks/check_corpus.py --overwrite",
+  "argv": [
+    "/Users/helias/Projects/govreport-sfu-tei-xml/src/checks/check_corpus.py",
+    "--overwrite"
+  ],
+  "timestamp": "2026-12-29T14:14:15+07:00",
+  "git_commit": "962e9cd21df8bf0373d9cdbf9ffa218af687de74",
+  "git_dirty": true,
+  "python": "3.11.17",
+  "packages": {
+    "natasha": "1.6.0",
+    "lxml": "6.2.1"
+  },
+  "params": {
+    "xml_root": [
+      "data/processed/tei/automatic",
+      "data/processed/tei/reports"
+    ]
+  },
+  "inputs": [
+    {
+      "path": "data/metadata/govreport_manifest_all.json",
+      "sha256": "526a8dfbd012cb8e6f69ab9a75e54a813688b186fab2e279ededecc6b57ab82a"
+    },
+    {
+      "path": "data/processed/tei/automatic/1828_1828_отчет_губернатора_енисейской_губернии_совету_министра_внутренних_дел_по_управлению_губернией.tei.xml",
+      "sha256": "ccfd448244853cf35541cba06b6caf01ec6f6d13d9b1c103a1e1b9e3784f3d12"
+    },
+    {
+      "path": "data/processed/tei/automatic/1841_1841_отчет_о_состоянии_енисейской_губернии.tei.xml",
+      "sha256": "224764263dc6df330c0f578015b8485562177af923357d3c529222ee9b39eb84"
+    },
+    {
+      "path": "data/processed/tei/automatic/1851_1851_отчет_енисейского_гражданского_губернатора_о_состоянии_енисейской_губернии.tei.xml",
+      "sha256": "d85682a0c5b703f487ae0e8d4687f7c4f365a5f6b439aad16c3713b96f3d98ab"
+    },
+    {
+      "path": "data/processed/tei/automatic/1852_1852_отчет_енисейского_гражданского_губернатора.tei.xml",
+      "sha256": "79ce457b8024c13401cd3fc7f3531f7fcb8ca8692bdfbdcf5486a6971329a577"
+    },
+    {
+      "path": "data/processed/tei/automatic/1863_1863_всеподданнейший_отчет_воен_губернатора_города_красноярска_и_енисейского_граждан_губернатора.tei.xml",
+      "sha256": "241853d3b5aa62a33e11c3f2752bcc84678fd201bddad677913e0ded20a788f1"
+    },
+    {
+      "path": "data/processed/tei/automatic/1864_1864_копия_с_всеподданнейшего_отчета_военного_губернатора_г_красноярска_и_енисейского_гражданского_губернатора_о_со.tei.xml",
+      "sha256": "13d96c399c583530a59d5419ff49ae4f86087901106a9f3f9c60046f672d7ad3"
+    },
+    {
+      "path": "data/processed/tei/automatic/1865_1865_отчет_о_состоянии_енисейской_губернии.tei.xml",
+      "sha256": "fffc7deb7d4455b2e7864498dfd4a2f59913663a02e30dac50268e5811b05974"
+    },
+    {
+      "path": "data/processed/tei/automatic/1866_1866_отчет_о_состоянии_енисейской_губернии.tei.xml",
+      "sha256": "20ec603639644994f08c3c281879426742cf2a7983a219891b37b0034a89c72a"
+    },
+    {
+      "path": "data/processed/tei/automatic/1867_1867_отчет_о_состоянии_енисейской_губернии.tei.xml",
+      "sha256": "0f4c5b514e5b4099be8083fce82be4eb87985a467b8ce304303328dc739d3078"
+    },
+    {
+      "path": "data/processed/tei/automatic/1868_1868_отчет_о_состоянии_енисейской_губернии.tei.xml",
+      "sha256": "d31cec2158084594236ee3f8142a2b29c50fe977b2a4302bd7290443c4d636c9"
+    },
+    {
+      "path": "data/processed/tei/automatic/1869_1869_отчет_о_состоянии_енисейской_губернии.tei.xml",
+      "sha256": "1784745fddddc8425d07557fd306b3fab6e771f4bdc1e561674ed567977df81f"
+    },
+    {
+      "path": "data/processed/tei/automatic/1870_1870_отчет_о_состоянии_енисейской_губернии.tei.xml",
+      "sha256": "8b13069a79fa44046383a745e5d9556f926d99038b6bda8ef48110ddaeed8318"
+    },
+    {
+      "path": "data/processed/tei/automatic/1871_1871_отчет_енисейского_губернатора.tei.xml",
+      "sha256": "f39eeca002ab954615e85b1305a9410ba8b6015e03229f6a279fc0e3bf33f2ee"
+    },
+    {
+      "path": "data/processed/tei/automatic/1872_1872_всеподданнейший_отчет_начальника_енисейской_губернии.tei.xml",
+      "sha256": "ef2a99186109be40a57518d0cee183ccce28051e00ef71d18e04c709e3f0de02"
+    },
+    {
+      "path": "data/processed/tei/automatic/1874_1874_отчет_енисейского_губернатора.tei.xml",
+      "sha256": "96c21268bacd1404d1446458db4b6949c5c33df10fb812405de83a8c9a12acbc"
+    },
+    {
+      "path": "data/processed/tei/automatic/1875_1875_отчет_енисейского_гражданского_губернатора.tei.xml",
+      "sha256": "c4b8dd73b4d4fb1c374e6800880877c5645d8ad33a0e86ae1578675afd30b452"
+    },
+    {
+      "path": "data/processed/tei/automatic/1876_1876_отчет_енисейского_губернатора.tei.xml",
+      "sha256": "93cdbfa7e659c6a2d094d344dc898c5bb3196a5d8e65b1c676e3b5a467ac6f65"
+    },
+    {
+      "path": "data/processed/tei/automatic/1877_1877_отчет_енисейского_губернатора.tei.xml",
+      "sha256": "e217633d7887e1f57373a9751fad1c691ccfc05f7e665515ada48d95bf8f1a3b"
+    },
+    {
+      "path": "data/processed/tei/automatic/1878_1878_отчет_енисейского_губернатора.tei.xml",
+      "sha256": "99841866b92bcc80534eb00a8ccbdcaacbb711eda8783f0b18d483114562e54e"
+    },
+    {
+      "path": "data/processed/tei/automatic/1882_1882_всеподданнейший_отчет_начальника_енисейской_губернии.tei.xml",
+      "sha256": "9ac7ca643c9b8c300da97548f6cb2ddc072a58525c56b21bb8a6eaddc5167cc9"
+    },
+    {
+      "path": "data/processed/tei/automatic/1883_1883_отчет_и_обзор_о_состоянии_енисейской_губернии.tei.xml",
+      "sha256": "4b337aa4e00f323612184c434f2c36ecb3b9c642cf312878e4eb2f424a0636aa"
+    },
+    {
+      "path": "data/processed/tei/automatic/1884_1884_всеподданнейший_отчет_начальника_енисейской_губернии.tei.xml",
+      "sha256": "af0e6e3f6f139bba82cd6ef08c6bc6e9261e7c3ecf9f66a88cd5e70a0abc3f22"
+    },
+    {
+      "path": "data/processed/tei/automatic/1885_1885_всеподданнейший_отчет_начальника_енисейской_губернии.tei.xml",
+      "sha256": "36fc84174a97de861e17ced0e922af2373cfd58006b757bdf80f6de623c30d63"
+    },
+    {
+      "path": "data/processed/tei/automatic/1889_1889_всеподданнейший_отчет_губернатора_енисейской_губернии.tei.xml",
+      "sha256": "b447f7e15482207a3cb231fc832f796c91f8ce39e16f383b4aa9625dbdc32cdb"
+    },
+    {
+      "path": "data/processed/tei/automatic/1894_1894_отчет_о_состоянии_енисейской_губернии.tei.xml",
+      "sha256": "ed3d72a08f2a398758a7641d5dda0626b1202f707be6af70b2aac21f4a96bfaa"
+    },
+    {
+      "path": "data/processed/tei/automatic/1895_1895_обзор_енисейской_губернии.tei.xml",
+      "sha256": "ff914b9c0f5c0942b93e0190a69e219b6cb9fe1d4e9927960c64400c35f7e270"
+    },
+    {
+      "path": "data/processed/tei/automatic/1896_1896_всеподданнейший_отчет_о_состоянии_енисейской_губернии.tei.xml",
+      "sha256": "1bfa8755f4f4ac485d2ef9d5d50fb504fc7646684cbe7ee56e5bc4cc476e8108"
+    },
+    {
+      "path": "data/processed/tei/automatic/1897_1897_всеподданнейший_отчет_о_состоянии_енисейской_губернии.tei.xml",
+      "sha256": "edceb4f638dc6ebd7cd867f97728df14df16dd36594ad54271c8c36e63ae287b"
+    },
+    {
+      "path": "data/processed/tei/automatic/1898_1898_всеподданнейший_отчет_енисейского_губернатора.tei.xml",
+      "sha256": "318eec426e08b1b2b179cfb3dd120699473db7f68d0a7bad24f00bd703f15b62"
+    },
+    {
+      "path": "data/processed/tei/automatic/1899_1899_всеподданнейший_отчет_енисейского_губернатора.tei.xml",
+      "sha256": "2f89f51c937895e49bb90fed24da04d4fa503857322727ffbac81f8a0d99a104"
+    },
+    {
+      "path": "data/processed/tei/automatic/1900_1900_отчет_о_состоянии_енисейской_губернии.tei.xml",
+      "sha256": "f68ac351329972257fde57025e115cbc92d6c1e5f6569ff62752c443dbb5c363"
+    },
+    {
+      "path": "data/processed/tei/automatic/1901_1901_всеподданнейший_отчет_енисейского_губернатора.tei.xml",
+      "sha256": "2e4247b3495782d89c37fc10b923c55a21761a2d9393cdd1edb30d61c897886d"
+    },
+    {
+      "path": "data/processed/tei/automatic/1902_1902_всеподданнейший_отчет_губернатора_енисейской_губернии.tei.xml",
+      "sha256": "e79805ea05b13a2ac671a372c902cd6e6b46f897c9be5a0c39e864dc79a92dc0"
+    },
+    {
+      "path": "data/processed/tei/reports/1828_report/1828_final_marked.xml",
+      "sha256": "d84af68d43914c4ec93c3c30476d70b615bbefbe87274257384a772f86d2b110"
+    },
+    {
+      "path": "data/processed/tei/reports/1828_report/1828_tei (2).xml",
+      "sha256": "a4961f737aa26f8f096bc5dc40f52a75b4c5ce08829154ae3144e5dbaa248e7c"
+    },
+    {
+      "path": "data/processed/tei/reports/1851_report/1851_final_injected.xml",
+      "sha256": "8f7f34e4fc0391b453592d07a3b0aec3411b12b9a2759cef5dd72b0b6e082972"
+    },
+    {
+      "path": "data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml",
+      "sha256": "2b1395406c2c15cc782bba44193707e52ba8b52a627674212810f9e5d2f87e31"
+    },
+    {
+      "path": "data/processed/tei/reports/1851_report/sub/1851_with_ids.xml",
+      "sha256": "625c92fb96a4fecf524723338bbd674dc0b6e027178624eeb2d1a96fde40c22f"
+    },
+    {
+      "path": "data/processed/tei/reports/1863_report/1863_final_injected.xml",
+      "sha256": "0af08fb31b182f5b7639b7ce7bef99127bd7269bd84b8e6281879f2ee36d9d1e"
+    },
+    {
+      "path": "data/processed/tei/reports/1867_report/1867_final_injected.xml",
+      "sha256": "0b81ea5a65746745a1c155d2ee47c0e8ffe7f6c7fcd356a7fc294ef15f41708a"
+    },
+    {
+      "path": "data/processed/tei/reports/1874_report/1874_final_marked (1).xml",
+      "sha256": "9eab81ca2ba9864f39df5c8ec448076ca8e2ff6581a61415b86aa73ff4a00d5d"
+    },
+    {
+      "path": "data/processed/tei/reports/1874_report/1874_with_ids (1).xml",
+      "sha256": "9eab81ca2ba9864f39df5c8ec448076ca8e2ff6581a61415b86aa73ff4a00d5d"
+    },
+    {
+      "path": "data/processed/tei/reports/1875_report/1875_final_injected.xml",
+      "sha256": "062b8bfac0f5b94468601f10bd2774ca84c29f634141b41bcbb5c7c145f97bed"
+    },
+    {
+      "path": "data/processed/tei/reports/1877_report/1877_final_marked.xml",
+      "sha256": "45001203e1fe1ce7c340bc7a5a8bf30671bb871a1b38105cb7f9d0c8157be3a5"
+    },
+    {
+      "path": "data/processed/tei/reports/1877_report/1877_with_ids.xml",
+      "sha256": "2d4ab81d76381b4c98656ae6c6e2d607f91405557588b6fd7e53f97bef6889de"
+    },
+    {
+      "path": "data/processed/tei/reports/1894_report/1894_1894_go_1894_sovremennyj_f42c4d0f1c.tei.xml",
+      "sha256": "8833c196e51e68ae50071ea371282628181b6b508db93f01daa2a95db82dd87a"
+    },
+    {
+      "path": "data/processed/tei/reports/1894_report/1894_final_marked (1).xml",
+      "sha256": "be020bae4dc100fe5d4aab241394b203b5f053da1d8b8cd043104603ab0c96ee"
+    },
+    {
+      "path": "data/processed/tei/reports/1897_report/1897_final_injected.xml",
+      "sha256": "50feb318014e3eb2c41a7196770557e281027c93df616fde8e3a5f63055ce215"
+    },
+    {
+      "path": "data/processed/tei/reports/1897_report/1897_final_marked.xml",
+      "sha256": "50feb318014e3eb2c41a7196770557e281027c93df616fde8e3a5f63055ce215"
+    },
+    {
+      "path": "data/processed/tei/reports/1899_report/1899_final_marked.xml",
+      "sha256": "6a7723f189e0274acb5ea270b98e6ec41194a4797c74274768cef9b4cf06937a"
+    },
+    {
+      "path": "data/processed/tei/reports/1900_report/1900_final_injected.xml",
+      "sha256": "cdb0c70cb467be039469427bd03a4e99f09012c98fd68198b608ae9cb9878068"
+    },
+    {
+      "path": "data/processed/tei/reports/1900_report/1900_final_marked.xml",
+      "sha256": "d1ff71e33c28029bb448f586ba47d5406c96ef568c8e17217030544539f1176c"
+    },
+    {
+      "path": "data/processed/tei/reports/1902_report/1902_1902_всеподданнейший_отчет_губернатора_енисейской_губернии.tei (1) (1).xml",
+      "sha256": "5e2f5668c891c2576b9ba3e77be0272d37ba8ce120edf84f619dc1ad2e0b63a9"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "data/interim/checks/checks.json",
+      "sha256": "30222b924ca09ae604601745b13b56ed7a9d881426273dab8a10709469e0b24f"
+    },
+    {
+      "path": "data/interim/checks/summary.md",
+      "sha256": "9abe04aa31fa9749f0c3d3926f11243cded4ec90f6876a15287459e71634502f"
+    }
+  ]
+}
