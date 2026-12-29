@@ -16,3 +16,5 @@ _to_delete/
 _scratch*/
 .DS_Store
 data/interim/smoke/
+data/interim/schemas/
+data/interim/tools/

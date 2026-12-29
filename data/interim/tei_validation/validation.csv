@@ -1,0 +1,54 @@
+file,layer,status,errors,first_error,jing_status
+data/processed/tei/automatic/1828_1828_отчет_губернатора_енисейской_губернии_совету_министра_внутренних_дел_по_управлению_губернией.tei.xml,automatic,valid,0,,valid
+data/processed/tei/automatic/1841_1841_отчет_о_состоянии_енисейской_губернии.tei.xml,automatic,valid,0,,valid
+data/processed/tei/automatic/1851_1851_отчет_енисейского_гражданского_губернатора_о_состоянии_енисейской_губернии.tei.xml,automatic,valid,0,,valid
+data/processed/tei/automatic/1852_1852_отчет_енисейского_гражданского_губернатора.tei.xml,automatic,invalid,2,Invalid attribute when for element date,invalid
+data/processed/tei/automatic/1863_1863_всеподданнейший_отчет_воен_губернатора_города_красноярска_и_енисейского_граждан_губернатора.tei.xml,automatic,valid,0,,valid
+data/processed/tei/automatic/1864_1864_копия_с_всеподданнейшего_отчета_военного_губернатора_г_красноярска_и_енисейского_гражданского_губернатора_о_со.tei.xml,automatic,valid,0,,valid
+data/processed/tei/automatic/1865_1865_отчет_о_состоянии_енисейской_губернии.tei.xml,automatic,valid,0,,valid
+data/processed/tei/automatic/1866_1866_отчет_о_состоянии_енисейской_губернии.tei.xml,automatic,valid,0,,valid
+data/processed/tei/automatic/1867_1867_отчет_о_состоянии_енисейской_губернии.tei.xml,automatic,valid,0,,valid
+data/processed/tei/automatic/1868_1868_отчет_о_состоянии_енисейской_губернии.tei.xml,automatic,valid,0,,valid
+data/processed/tei/automatic/1869_1869_отчет_о_состоянии_енисейской_губернии.tei.xml,automatic,valid,0,,valid
+data/processed/tei/automatic/1870_1870_отчет_о_состоянии_енисейской_губернии.tei.xml,automatic,valid,0,,valid
+data/processed/tei/automatic/1871_1871_отчет_енисейского_губернатора.tei.xml,automatic,valid,0,,valid
+data/processed/tei/automatic/1872_1872_всеподданнейший_отчет_начальника_енисейской_губернии.tei.xml,automatic,valid,0,,valid
+data/processed/tei/automatic/1874_1874_отчет_енисейского_губернатора.tei.xml,automatic,valid,0,,valid
+data/processed/tei/automatic/1875_1875_отчет_енисейского_гражданского_губернатора.tei.xml,automatic,valid,0,,valid
+data/processed/tei/automatic/1876_1876_отчет_енисейского_губернатора.tei.xml,automatic,valid,0,,valid
+data/processed/tei/automatic/1877_1877_отчет_енисейского_губернатора.tei.xml,automatic,valid,0,,valid
+data/processed/tei/automatic/1878_1878_отчет_енисейского_губернатора.tei.xml,automatic,valid,0,,valid
+data/processed/tei/automatic/1882_1882_всеподданнейший_отчет_начальника_енисейской_губернии.tei.xml,automatic,valid,0,,valid
+data/processed/tei/automatic/1883_1883_отчет_и_обзор_о_состоянии_енисейской_губернии.tei.xml,automatic,valid,0,,valid
+data/processed/tei/automatic/1884_1884_всеподданнейший_отчет_начальника_енисейской_губернии.tei.xml,automatic,valid,0,,valid
+data/processed/tei/automatic/1885_1885_всеподданнейший_отчет_начальника_енисейской_губернии.tei.xml,automatic,valid,0,,valid
+data/processed/tei/automatic/1889_1889_всеподданнейший_отчет_губернатора_енисейской_губернии.tei.xml,automatic,valid,0,,valid
+data/processed/tei/automatic/1894_1894_отчет_о_состоянии_енисейской_губернии.tei.xml,automatic,valid,0,,valid
+data/processed/tei/automatic/1895_1895_обзор_енисейской_губернии.tei.xml,automatic,valid,0,,valid
+data/processed/tei/automatic/1896_1896_всеподданнейший_отчет_о_состоянии_енисейской_губернии.tei.xml,automatic,valid,0,,valid
+data/processed/tei/automatic/1897_1897_всеподданнейший_отчет_о_состоянии_енисейской_губернии.tei.xml,automatic,valid,0,,valid
+data/processed/tei/automatic/1898_1898_всеподданнейший_отчет_енисейского_губернатора.tei.xml,automatic,valid,0,,valid
+data/processed/tei/automatic/1899_1899_всеподданнейший_отчет_енисейского_губернатора.tei.xml,automatic,valid,0,,valid
+data/processed/tei/automatic/1900_1900_отчет_о_состоянии_енисейской_губернии.tei.xml,automatic,valid,0,,valid
+data/processed/tei/automatic/1901_1901_всеподданнейший_отчет_енисейского_губернатора.tei.xml,automatic,valid,0,,valid
+data/processed/tei/automatic/1902_1902_всеподданнейший_отчет_губернатора_енисейской_губернии.tei.xml,automatic,valid,0,,valid
+data/processed/tei/reports/1828_report/1828_final_marked.xml,reports,invalid,107,Invalid attribute type for element placeName,invalid
+data/processed/tei/reports/1828_report/1828_tei (2).xml,reports,valid,0,,valid
+data/processed/tei/reports/1851_report/1851_final_injected.xml,reports,invalid,149,Did not expect element listBibl there,invalid
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,reports,invalid,149,Did not expect element listBibl there,invalid
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,reports,invalid,149,Did not expect element listBibl there,invalid
+data/processed/tei/reports/1863_report/1863_final_injected.xml,reports,invalid,22,Did not expect element listBibl there,invalid
+data/processed/tei/reports/1867_report/1867_final_injected.xml,reports,invalid,39,Did not expect element listBibl there,invalid
+data/processed/tei/reports/1874_report/1874_final_marked (1).xml,reports,invalid,22,Invalid attribute subtype for element orgName,invalid
+data/processed/tei/reports/1874_report/1874_with_ids (1).xml,reports,invalid,22,Invalid attribute subtype for element orgName,invalid
+data/processed/tei/reports/1875_report/1875_final_injected.xml,reports,invalid,45,Invalid attribute subtype for element orgName,invalid
+data/processed/tei/reports/1877_report/1877_final_marked.xml,reports,invalid,7,Did not expect element bibl there,invalid
+data/processed/tei/reports/1877_report/1877_with_ids.xml,reports,invalid,7,Did not expect element bibl there,invalid
+data/processed/tei/reports/1894_report/1894_1894_go_1894_sovremennyj_f42c4d0f1c.tei.xml,reports,valid,0,,valid
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,reports,invalid,107,Invalid attribute subtype for element orgName,invalid
+data/processed/tei/reports/1897_report/1897_final_injected.xml,reports,invalid,16,Invalid attribute subtype for element placeName,invalid
+data/processed/tei/reports/1897_report/1897_final_marked.xml,reports,invalid,16,Invalid attribute subtype for element placeName,invalid
+data/processed/tei/reports/1899_report/1899_final_marked.xml,reports,not_wellformed,0,"Opening and ending tag mismatch: body line 222 and standOff, line 1507, column 12 (1899_final_marked.xml, line 1507)",
+data/processed/tei/reports/1900_report/1900_final_injected.xml,reports,not_wellformed,0,"ID d1 already defined, line 918, column 31 (1900_final_injected.xml, line 918)",
+data/processed/tei/reports/1900_report/1900_final_marked.xml,reports,invalid,99,Invalid attribute subtype for element placeName,invalid
+data/processed/tei/reports/1902_report/1902_1902_всеподданнейший_отчет_губернатора_енисейской_губернии.tei (1) (1).xml,reports,not_wellformed,0,"Extra content at the end of the document, line 144, column 3 (1902_1902_всеподданнейший_отчет_губернатора_енисейской_губернии.tei (1) (1).xml, line 144)",

@@ -1,0 +1,49 @@
+{
+  "command": "python /Users/helias/Projects/govreport-sfu-tei-xml/src/checks/validate_tei.py --schema data/interim/schemas/tei_all.rng --xml-root data/interim/experiment/1828/tei_rules --output-dir data/interim/tei_validation/current_code_1828",
+  "argv": [
+    "/Users/helias/Projects/govreport-sfu-tei-xml/src/checks/validate_tei.py",
+    "--schema",
+    "data/interim/schemas/tei_all.rng",
+    "--xml-root",
+    "data/interim/experiment/1828/tei_rules",
+    "--output-dir",
+    "data/interim/tei_validation/current_code_1828"
+  ],
+  "timestamp": "2026-12-29T14:45:31+07:00",
+  "git_commit": "cd7c46698f0a1f546e951f710781e4df625ad6a0",
+  "git_dirty": true,
+  "python": "3.11.17",
+  "packages": {
+    "natasha": "1.6.0",
+    "lxml": "6.2.1"
+  },
+  "params": {
+    "jing": false,
+    "schema": "TEI P5 4.12.0 tei_all.rng",
+    "validator": "lxml 6.2.1 / libxml2 (2, 14, 6)"
+  },
+  "inputs": [
+    {
+      "path": "data/interim/schemas/tei_all.rng",
+      "sha256": "b0f115095ead2ccc6933aa3365c6f4a82cba3b2ec7eee7f76bb616d7a63b7e48"
+    },
+    {
+      "path": "data/interim/experiment/1828/tei_rules/1828_1828_отчет_губернатора_енисейской_губернии_совету_министра_внутренних_дел_по_управлению_губернией.tei.xml",
+      "sha256": "4b6d10c7afb5f3fc952f825b61cb18a23ed7c78acfde785e01744283d2b3ceae"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "data/interim/tei_validation/current_code_1828/validation.csv",
+      "sha256": "2d7ccb59c9b6a2d984e11307511b31034f00703e3a210649c0bcc0df540599b4"
+    },
+    {
+      "path": "data/interim/tei_validation/current_code_1828/errors.csv",
+      "sha256": "499d0f7aac42bf52223f3331d36f2c1eefccc7cc029eccebd481aa3d810b6f65"
+    },
+    {
+      "path": "data/interim/tei_validation/current_code_1828/summary.md",
+      "sha256": "4a480e7ee561713e05d70220e6f64d0b8a5b40499d680bf9d016d4a29e8bd687"
+    }
+  ]
+}

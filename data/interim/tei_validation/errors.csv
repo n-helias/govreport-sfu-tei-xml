@@ -1,0 +1,959 @@
+file,line,message
+data/processed/tei/automatic/1852_1852_отчет_енисейского_гражданского_губернатора.tei.xml,4621,Invalid attribute when for element date
+data/processed/tei/automatic/1852_1852_отчет_енисейского_гражданского_губернатора.tei.xml,4623,Invalid attribute when for element date
+data/processed/tei/reports/1828_report/1828_final_marked.xml,43,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,43,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,47,Invalid attribute type for element orgName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,47,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,47,Invalid attribute type for element orgName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,47,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,47,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,51,Invalid attribute type for element orgName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,51,Invalid attribute type for element orgName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,51,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,51,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,51,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,51,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,55,Invalid attribute type for element persName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,55,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,55,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,55,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,55,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,55,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,55,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,55,Invalid attribute type for element orgName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,55,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,55,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,56,Invalid attribute type for element orgName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,58,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,58,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,58,Invalid attribute subtype for element persName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,58,Invalid attribute type for element orgName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,58,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,58,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,58,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,58,Invalid attribute type for element orgName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,58,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,58,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,58,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,58,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,58,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,58,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,60,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,60,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,60,Invalid attribute type for element orgName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,60,Invalid attribute type for element orgName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,60,Invalid attribute type for element orgName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,60,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,60,Invalid attribute type for element orgName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,60,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,60,Invalid attribute type for element orgName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,62,Invalid attribute type for element orgName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,62,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,62,Invalid attribute type for element orgName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,62,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,62,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,62,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,62,Invalid attribute type for element orgName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,62,Invalid attribute subtype for element persName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,62,Invalid attribute type for element orgName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,64,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,64,Invalid attribute type for element orgName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,64,Invalid attribute type for element orgName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,64,Invalid attribute subtype for element persName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,64,Invalid attribute type for element orgName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,64,Invalid attribute type for element orgName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,64,Invalid attribute type for element orgName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,64,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,64,Invalid attribute subtype for element persName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,66,Invalid attribute type for element orgName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,66,Invalid attribute type for element persName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,66,Invalid attribute type for element persName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,66,Invalid attribute type for element persName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,66,Invalid attribute type for element persName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,66,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,66,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,66,Invalid attribute type for element persName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,66,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,68,Invalid attribute type for element orgName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,68,Invalid attribute type for element orgName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,68,Invalid attribute type for element persName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,68,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,68,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,68,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,68,Invalid attribute type for element persName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,68,Invalid attribute subtype for element persName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,70,Invalid attribute type for element orgName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,70,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,70,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,70,Invalid attribute type for element persName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,70,Invalid attribute type for element persName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,70,Invalid attribute type for element orgName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,70,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,71,Invalid attribute subtype for element persName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,71,Invalid attribute subtype for element persName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,75,Did not expect element person there
+data/processed/tei/reports/1828_report/1828_final_marked.xml,75,"Expecting element desc, got person"
+data/processed/tei/reports/1828_report/1828_final_marked.xml,92,Invalid attribute type for element persName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,79,Element listPerson has extra content: person
+data/processed/tei/reports/1828_report/1828_final_marked.xml,140,Did not expect element place there
+data/processed/tei/reports/1828_report/1828_final_marked.xml,140,"Expecting element desc, got place"
+data/processed/tei/reports/1828_report/1828_final_marked.xml,142,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,172,Invalid attribute type for element placeName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,144,Did not expect element place there
+data/processed/tei/reports/1828_report/1828_final_marked.xml,144,Element listPlace has extra content: place
+data/processed/tei/reports/1828_report/1828_final_marked.xml,181,Did not expect element org there
+data/processed/tei/reports/1828_report/1828_final_marked.xml,181,"Expecting element desc, got org"
+data/processed/tei/reports/1828_report/1828_final_marked.xml,183,Invalid attribute type for element orgName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,189,Invalid attribute type for element orgName
+data/processed/tei/reports/1828_report/1828_final_marked.xml,185,Did not expect element org there
+data/processed/tei/reports/1828_report/1828_final_marked.xml,185,Element listOrg has extra content: org
+data/processed/tei/reports/1851_report/1851_final_injected.xml,24,Did not expect element listBibl there
+data/processed/tei/reports/1851_report/1851_final_injected.xml,104,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,104,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,110,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,110,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,110,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,110,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,110,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,110,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,113,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,113,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,113,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,113,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,113,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,113,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,113,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,113,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,113,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,113,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,113,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,113,Invalid attribute subtype for element orgName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,113,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,116,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,116,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,116,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,116,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,116,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,116,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,116,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,116,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,116,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,116,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,116,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,116,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,118,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,118,Invalid attribute subtype for element persName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,118,Invalid attribute subtype for element persName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,118,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,119,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,119,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,121,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,121,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,122,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,123,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,124,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,124,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,124,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,126,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,126,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,127,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,127,Invalid attribute subtype for element persName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,127,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,127,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,127,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,127,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,129,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,129,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,129,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,129,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,129,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,131,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,131,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,131,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,131,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,131,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,132,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,132,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,132,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,134,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,135,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,135,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,137,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,137,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,140,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,140,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,140,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,140,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,140,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,142,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,142,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,142,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,142,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,142,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,144,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,144,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,144,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,144,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,144,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,144,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,144,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,144,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,144,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,146,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,146,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,146,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,146,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,146,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,148,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,148,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,148,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,148,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,148,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,148,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,150,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,150,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,150,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,150,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,150,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,150,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,150,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,153,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,153,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,155,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,155,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,155,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,155,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,155,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,157,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,157,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,157,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,157,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,157,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,157,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,157,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,157,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,159,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,159,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,161,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,161,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,161,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,163,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,163,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,211,Invalid attribute name for element ref
+data/processed/tei/reports/1851_report/1851_final_injected.xml,788,Did not expect element person there
+data/processed/tei/reports/1851_report/1851_final_injected.xml,788,"Expecting element desc, got person"
+data/processed/tei/reports/1851_report/1851_final_injected.xml,802,Invalid attribute subtype for element persName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,792,Element listPerson has extra content: person
+data/processed/tei/reports/1851_report/1851_final_injected.xml,1258,Did not expect element place there
+data/processed/tei/reports/1851_report/1851_final_injected.xml,1258,"Expecting element desc, got place"
+data/processed/tei/reports/1851_report/1851_final_injected.xml,1260,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,1263,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,1262,Did not expect element place there
+data/processed/tei/reports/1851_report/1851_final_injected.xml,1262,Element listPlace has extra content: place
+data/processed/tei/reports/1851_report/1851_final_injected.xml,1362,Did not expect element org there
+data/processed/tei/reports/1851_report/1851_final_injected.xml,1362,"Expecting element desc, got org"
+data/processed/tei/reports/1851_report/1851_final_injected.xml,1364,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,1367,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/1851_final_injected.xml,1366,Did not expect element org there
+data/processed/tei/reports/1851_report/1851_final_injected.xml,1366,Element listOrg has extra content: org
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,24,Did not expect element listBibl there
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,104,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,104,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,110,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,110,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,110,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,110,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,110,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,110,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,113,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,113,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,113,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,113,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,113,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,113,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,113,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,113,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,113,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,113,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,113,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,113,Invalid attribute subtype for element orgName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,113,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,116,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,116,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,116,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,116,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,116,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,116,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,116,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,116,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,116,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,116,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,116,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,116,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,118,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,118,Invalid attribute subtype for element persName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,118,Invalid attribute subtype for element persName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,118,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,119,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,119,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,121,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,121,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,122,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,123,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,124,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,124,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,124,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,126,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,126,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,127,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,127,Invalid attribute subtype for element persName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,127,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,127,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,127,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,127,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,129,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,129,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,129,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,129,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,129,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,131,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,131,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,131,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,131,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,131,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,132,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,132,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,132,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,134,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,135,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,135,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,137,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,137,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,140,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,140,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,140,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,140,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,140,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,142,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,142,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,142,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,142,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,142,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,144,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,144,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,144,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,144,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,144,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,144,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,144,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,144,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,144,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,146,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,146,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,146,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,146,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,146,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,148,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,148,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,148,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,148,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,148,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,148,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,150,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,150,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,150,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,150,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,150,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,150,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,150,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,153,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,153,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,155,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,155,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,155,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,155,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,155,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,157,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,157,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,157,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,157,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,157,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,157,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,157,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,157,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,159,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,159,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,161,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,161,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,161,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,163,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,163,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,211,Invalid attribute name for element ref
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,330,Did not expect element person there
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,330,"Expecting element desc, got person"
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,344,Invalid attribute subtype for element persName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,334,Element listPerson has extra content: person
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,800,Did not expect element place there
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,800,"Expecting element desc, got place"
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,802,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,805,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,804,Did not expect element place there
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,804,Element listPlace has extra content: place
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,904,Did not expect element org there
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,904,"Expecting element desc, got org"
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,906,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,909,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,908,Did not expect element org there
+data/processed/tei/reports/1851_report/sub/1851_final_with_refs.xml,908,Element listOrg has extra content: org
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,24,Did not expect element listBibl there
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,104,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,104,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,110,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,110,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,110,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,110,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,110,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,110,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,113,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,113,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,113,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,113,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,113,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,113,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,113,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,113,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,113,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,113,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,113,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,113,Invalid attribute subtype for element orgName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,113,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,116,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,116,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,116,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,116,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,116,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,116,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,116,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,116,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,116,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,116,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,116,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,116,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,118,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,118,Invalid attribute subtype for element persName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,118,Invalid attribute subtype for element persName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,118,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,119,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,119,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,121,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,121,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,122,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,123,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,124,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,124,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,124,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,126,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,126,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,127,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,127,Invalid attribute subtype for element persName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,127,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,127,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,127,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,127,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,129,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,129,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,129,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,129,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,129,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,131,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,131,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,131,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,131,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,131,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,132,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,132,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,132,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,134,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,135,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,135,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,137,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,137,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,140,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,140,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,140,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,140,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,140,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,142,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,142,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,142,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,142,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,142,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,144,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,144,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,144,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,144,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,144,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,144,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,144,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,144,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,144,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,146,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,146,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,146,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,146,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,146,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,148,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,148,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,148,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,148,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,148,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,148,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,150,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,150,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,150,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,150,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,150,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,150,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,150,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,153,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,153,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,155,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,155,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,155,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,155,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,155,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,157,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,157,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,157,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,157,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,157,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,157,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,157,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,157,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,159,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,159,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,161,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,161,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,161,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,163,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,163,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,211,Invalid attribute name for element ref
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,330,Did not expect element person there
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,330,"Expecting element desc, got person"
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,344,Invalid attribute subtype for element persName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,334,Element listPerson has extra content: person
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,800,Did not expect element place there
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,800,"Expecting element desc, got place"
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,802,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,805,Invalid attribute type for element placeName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,804,Did not expect element place there
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,804,Element listPlace has extra content: place
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,904,Did not expect element org there
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,904,"Expecting element desc, got org"
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,906,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,909,Invalid attribute type for element orgName
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,908,Did not expect element org there
+data/processed/tei/reports/1851_report/sub/1851_with_ids.xml,908,Element listOrg has extra content: org
+data/processed/tei/reports/1863_report/1863_final_injected.xml,24,Did not expect element listBibl there
+data/processed/tei/reports/1863_report/1863_final_injected.xml,631,Invalid attribute subtype for element orgName
+data/processed/tei/reports/1863_report/1863_final_injected.xml,635,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1863_report/1863_final_injected.xml,639,Did not expect element ref there
+data/processed/tei/reports/1863_report/1863_final_injected.xml,2212,Did not expect element person there
+data/processed/tei/reports/1863_report/1863_final_injected.xml,2212,"Expecting element desc, got person"
+data/processed/tei/reports/1863_report/1863_final_injected.xml,2214,Invalid attribute subtype for element persName
+data/processed/tei/reports/1863_report/1863_final_injected.xml,2217,Invalid attribute subtype for element persName
+data/processed/tei/reports/1863_report/1863_final_injected.xml,2216,Did not expect element person there
+data/processed/tei/reports/1863_report/1863_final_injected.xml,2216,Element listPerson has extra content: person
+data/processed/tei/reports/1863_report/1863_final_injected.xml,2679,Did not expect element place there
+data/processed/tei/reports/1863_report/1863_final_injected.xml,2679,"Expecting element desc, got place"
+data/processed/tei/reports/1863_report/1863_final_injected.xml,2681,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1863_report/1863_final_injected.xml,2684,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1863_report/1863_final_injected.xml,2683,Did not expect element place there
+data/processed/tei/reports/1863_report/1863_final_injected.xml,2683,Element listPlace has extra content: place
+data/processed/tei/reports/1863_report/1863_final_injected.xml,2834,Did not expect element org there
+data/processed/tei/reports/1863_report/1863_final_injected.xml,2834,"Expecting element desc, got org"
+data/processed/tei/reports/1863_report/1863_final_injected.xml,2836,Invalid attribute subtype for element orgName
+data/processed/tei/reports/1863_report/1863_final_injected.xml,2839,Invalid attribute subtype for element orgName
+data/processed/tei/reports/1863_report/1863_final_injected.xml,2838,Did not expect element org there
+data/processed/tei/reports/1863_report/1863_final_injected.xml,2838,Element listOrg has extra content: org
+data/processed/tei/reports/1867_report/1867_final_injected.xml,24,Did not expect element listBibl there
+data/processed/tei/reports/1867_report/1867_final_injected.xml,739,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1867_report/1867_final_injected.xml,747,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1867_report/1867_final_injected.xml,747,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1867_report/1867_final_injected.xml,747,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1867_report/1867_final_injected.xml,756,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1867_report/1867_final_injected.xml,758,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1867_report/1867_final_injected.xml,760,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1867_report/1867_final_injected.xml,762,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1867_report/1867_final_injected.xml,762,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1867_report/1867_final_injected.xml,782,Invalid attribute subtype for element orgName
+data/processed/tei/reports/1867_report/1867_final_injected.xml,782,Invalid attribute subtype for element orgName
+data/processed/tei/reports/1867_report/1867_final_injected.xml,789,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1867_report/1867_final_injected.xml,790,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1867_report/1867_final_injected.xml,790,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1867_report/1867_final_injected.xml,790,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1867_report/1867_final_injected.xml,793,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1867_report/1867_final_injected.xml,795,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1867_report/1867_final_injected.xml,796,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1867_report/1867_final_injected.xml,799,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1867_report/1867_final_injected.xml,799,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1867_report/1867_final_injected.xml,799,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1867_report/1867_final_injected.xml,802,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1867_report/1867_final_injected.xml,802,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1867_report/1867_final_injected.xml,802,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1867_report/1867_final_injected.xml,802,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1867_report/1867_final_injected.xml,879,Did not expect element ref there
+data/processed/tei/reports/1867_report/1867_final_injected.xml,2701,Did not expect element place there
+data/processed/tei/reports/1867_report/1867_final_injected.xml,2701,"Expecting element desc, got place"
+data/processed/tei/reports/1867_report/1867_final_injected.xml,2703,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1867_report/1867_final_injected.xml,2706,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1867_report/1867_final_injected.xml,2705,Did not expect element place there
+data/processed/tei/reports/1867_report/1867_final_injected.xml,2705,Element listPlace has extra content: place
+data/processed/tei/reports/1867_report/1867_final_injected.xml,2832,Did not expect element org there
+data/processed/tei/reports/1867_report/1867_final_injected.xml,2832,"Expecting element desc, got org"
+data/processed/tei/reports/1867_report/1867_final_injected.xml,2834,Invalid attribute subtype for element orgName
+data/processed/tei/reports/1867_report/1867_final_injected.xml,2837,Invalid attribute subtype for element orgName
+data/processed/tei/reports/1867_report/1867_final_injected.xml,2836,Did not expect element org there
+data/processed/tei/reports/1867_report/1867_final_injected.xml,2836,Element listOrg has extra content: org
+data/processed/tei/reports/1874_report/1874_final_marked (1).xml,161,Invalid attribute subtype for element orgName
+data/processed/tei/reports/1874_report/1874_final_marked (1).xml,162,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1874_report/1874_final_marked (1).xml,184,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1874_report/1874_final_marked (1).xml,186,Did not expect element ref there
+data/processed/tei/reports/1874_report/1874_final_marked (1).xml,871,Did not expect element person there
+data/processed/tei/reports/1874_report/1874_final_marked (1).xml,871,"Expecting element desc, got person"
+data/processed/tei/reports/1874_report/1874_final_marked (1).xml,873,Invalid attribute subtype for element persName
+data/processed/tei/reports/1874_report/1874_final_marked (1).xml,876,Invalid attribute subtype for element persName
+data/processed/tei/reports/1874_report/1874_final_marked (1).xml,875,Did not expect element person there
+data/processed/tei/reports/1874_report/1874_final_marked (1).xml,875,Element listPerson has extra content: person
+data/processed/tei/reports/1874_report/1874_final_marked (1).xml,882,Did not expect element place there
+data/processed/tei/reports/1874_report/1874_final_marked (1).xml,882,"Expecting element desc, got place"
+data/processed/tei/reports/1874_report/1874_final_marked (1).xml,884,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1874_report/1874_final_marked (1).xml,887,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1874_report/1874_final_marked (1).xml,886,Did not expect element place there
+data/processed/tei/reports/1874_report/1874_final_marked (1).xml,886,Element listPlace has extra content: place
+data/processed/tei/reports/1874_report/1874_final_marked (1).xml,962,Did not expect element org there
+data/processed/tei/reports/1874_report/1874_final_marked (1).xml,962,"Expecting element desc, got org"
+data/processed/tei/reports/1874_report/1874_final_marked (1).xml,964,Invalid attribute subtype for element orgName
+data/processed/tei/reports/1874_report/1874_final_marked (1).xml,967,Invalid attribute subtype for element orgName
+data/processed/tei/reports/1874_report/1874_final_marked (1).xml,966,Did not expect element org there
+data/processed/tei/reports/1874_report/1874_final_marked (1).xml,966,Element listOrg has extra content: org
+data/processed/tei/reports/1874_report/1874_with_ids (1).xml,161,Invalid attribute subtype for element orgName
+data/processed/tei/reports/1874_report/1874_with_ids (1).xml,162,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1874_report/1874_with_ids (1).xml,184,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1874_report/1874_with_ids (1).xml,186,Did not expect element ref there
+data/processed/tei/reports/1874_report/1874_with_ids (1).xml,871,Did not expect element person there
+data/processed/tei/reports/1874_report/1874_with_ids (1).xml,871,"Expecting element desc, got person"
+data/processed/tei/reports/1874_report/1874_with_ids (1).xml,873,Invalid attribute subtype for element persName
+data/processed/tei/reports/1874_report/1874_with_ids (1).xml,876,Invalid attribute subtype for element persName
+data/processed/tei/reports/1874_report/1874_with_ids (1).xml,875,Did not expect element person there
+data/processed/tei/reports/1874_report/1874_with_ids (1).xml,875,Element listPerson has extra content: person
+data/processed/tei/reports/1874_report/1874_with_ids (1).xml,882,Did not expect element place there
+data/processed/tei/reports/1874_report/1874_with_ids (1).xml,882,"Expecting element desc, got place"
+data/processed/tei/reports/1874_report/1874_with_ids (1).xml,884,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1874_report/1874_with_ids (1).xml,887,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1874_report/1874_with_ids (1).xml,886,Did not expect element place there
+data/processed/tei/reports/1874_report/1874_with_ids (1).xml,886,Element listPlace has extra content: place
+data/processed/tei/reports/1874_report/1874_with_ids (1).xml,962,Did not expect element org there
+data/processed/tei/reports/1874_report/1874_with_ids (1).xml,962,"Expecting element desc, got org"
+data/processed/tei/reports/1874_report/1874_with_ids (1).xml,964,Invalid attribute subtype for element orgName
+data/processed/tei/reports/1874_report/1874_with_ids (1).xml,967,Invalid attribute subtype for element orgName
+data/processed/tei/reports/1874_report/1874_with_ids (1).xml,966,Did not expect element org there
+data/processed/tei/reports/1874_report/1874_with_ids (1).xml,966,Element listOrg has extra content: org
+data/processed/tei/reports/1875_report/1875_final_injected.xml,139,Invalid attribute subtype for element orgName
+data/processed/tei/reports/1875_report/1875_final_injected.xml,140,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1875_report/1875_final_injected.xml,142,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1875_report/1875_final_injected.xml,142,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1875_report/1875_final_injected.xml,142,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1875_report/1875_final_injected.xml,149,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1875_report/1875_final_injected.xml,149,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1875_report/1875_final_injected.xml,149,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1875_report/1875_final_injected.xml,149,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1875_report/1875_final_injected.xml,153,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1875_report/1875_final_injected.xml,153,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1875_report/1875_final_injected.xml,153,Invalid attribute subtype for element orgName
+data/processed/tei/reports/1875_report/1875_final_injected.xml,157,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1875_report/1875_final_injected.xml,157,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1875_report/1875_final_injected.xml,157,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1875_report/1875_final_injected.xml,159,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1875_report/1875_final_injected.xml,159,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1875_report/1875_final_injected.xml,159,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1875_report/1875_final_injected.xml,159,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1875_report/1875_final_injected.xml,159,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1875_report/1875_final_injected.xml,159,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1875_report/1875_final_injected.xml,161,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1875_report/1875_final_injected.xml,165,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1875_report/1875_final_injected.xml,165,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1875_report/1875_final_injected.xml,165,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1875_report/1875_final_injected.xml,165,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1875_report/1875_final_injected.xml,167,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1875_report/1875_final_injected.xml,167,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1875_report/1875_final_injected.xml,167,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1875_report/1875_final_injected.xml,167,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1875_report/1875_final_injected.xml,167,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1875_report/1875_final_injected.xml,167,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1875_report/1875_final_injected.xml,168,Did not expect element ref there
+data/processed/tei/reports/1875_report/1875_final_injected.xml,569,Did not expect element place there
+data/processed/tei/reports/1875_report/1875_final_injected.xml,569,"Expecting element desc, got place"
+data/processed/tei/reports/1875_report/1875_final_injected.xml,571,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1875_report/1875_final_injected.xml,574,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1875_report/1875_final_injected.xml,573,Did not expect element place there
+data/processed/tei/reports/1875_report/1875_final_injected.xml,573,Element listPlace has extra content: place
+data/processed/tei/reports/1875_report/1875_final_injected.xml,637,Did not expect element org there
+data/processed/tei/reports/1875_report/1875_final_injected.xml,637,"Expecting element desc, got org"
+data/processed/tei/reports/1875_report/1875_final_injected.xml,639,Invalid attribute subtype for element orgName
+data/processed/tei/reports/1875_report/1875_final_injected.xml,648,Invalid attribute subtype for element orgName
+data/processed/tei/reports/1875_report/1875_final_injected.xml,641,Did not expect element org there
+data/processed/tei/reports/1875_report/1875_final_injected.xml,641,Element listOrg has extra content: org
+data/processed/tei/reports/1877_report/1877_final_marked.xml,25,Did not expect element bibl there
+data/processed/tei/reports/1877_report/1877_final_marked.xml,25,"Expecting element desc, got bibl"
+data/processed/tei/reports/1877_report/1877_final_marked.xml,144,Did not expect element bibl there
+data/processed/tei/reports/1877_report/1877_final_marked.xml,144,"Expecting element desc, got bibl"
+data/processed/tei/reports/1877_report/1877_final_marked.xml,147,Did not expect element bibl there
+data/processed/tei/reports/1877_report/1877_final_marked.xml,166,Did not expect element text there
+data/processed/tei/reports/1877_report/1877_final_marked.xml,2,"Expecting an element , got nothing"
+data/processed/tei/reports/1877_report/1877_with_ids.xml,25,Did not expect element bibl there
+data/processed/tei/reports/1877_report/1877_with_ids.xml,25,"Expecting element desc, got bibl"
+data/processed/tei/reports/1877_report/1877_with_ids.xml,144,Did not expect element bibl there
+data/processed/tei/reports/1877_report/1877_with_ids.xml,144,"Expecting element desc, got bibl"
+data/processed/tei/reports/1877_report/1877_with_ids.xml,147,Did not expect element bibl there
+data/processed/tei/reports/1877_report/1877_with_ids.xml,166,Did not expect element text there
+data/processed/tei/reports/1877_report/1877_with_ids.xml,2,"Expecting an element , got nothing"
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,194,Invalid attribute subtype for element orgName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,198,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,198,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,198,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,198,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,198,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,202,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,204,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,204,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,204,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,206,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,206,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,206,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,206,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,208,Invalid attribute subtype for element orgName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,209,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,209,Invalid attribute subtype for element orgName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,219,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,219,Invalid attribute subtype for element orgName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,219,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,219,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,223,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,223,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,229,Invalid attribute subtype for element orgName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,229,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,229,Invalid attribute subtype for element orgName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,229,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,229,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,231,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,234,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,234,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,234,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,236,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,236,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,238,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,240,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,242,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,244,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,244,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,244,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,244,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,244,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,244,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,244,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,244,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,244,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,246,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,248,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,248,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,248,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,248,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,248,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,248,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,248,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,248,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,250,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,250,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,250,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,250,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,250,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,250,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,250,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,250,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,252,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,254,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,254,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,254,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,254,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,256,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,256,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,256,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,256,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,256,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,256,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,256,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,256,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,262,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,264,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,266,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,266,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,266,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,266,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,266,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,268,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,268,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,268,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,268,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,268,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,268,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,268,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,268,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,268,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,268,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,268,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,268,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,268,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,268,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,270,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,270,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,270,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,270,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,270,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,270,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,270,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,272,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,273,Did not expect element ref there
+data/processed/tei/reports/1894_report/1894_final_marked (1).xml,569,Did not expect element standOff there
+data/processed/tei/reports/1897_report/1897_final_injected.xml,234,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1897_report/1897_final_injected.xml,236,Invalid attribute subtype for element orgName
+data/processed/tei/reports/1897_report/1897_final_injected.xml,237,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1897_report/1897_final_injected.xml,237,Did not expect element ref there
+data/processed/tei/reports/1897_report/1897_final_injected.xml,603,Did not expect element place there
+data/processed/tei/reports/1897_report/1897_final_injected.xml,603,"Expecting element desc, got place"
+data/processed/tei/reports/1897_report/1897_final_injected.xml,605,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1897_report/1897_final_injected.xml,608,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1897_report/1897_final_injected.xml,607,Did not expect element place there
+data/processed/tei/reports/1897_report/1897_final_injected.xml,607,Element listPlace has extra content: place
+data/processed/tei/reports/1897_report/1897_final_injected.xml,734,Did not expect element org there
+data/processed/tei/reports/1897_report/1897_final_injected.xml,734,"Expecting element desc, got org"
+data/processed/tei/reports/1897_report/1897_final_injected.xml,736,Invalid attribute subtype for element orgName
+data/processed/tei/reports/1897_report/1897_final_injected.xml,739,Invalid attribute subtype for element orgName
+data/processed/tei/reports/1897_report/1897_final_injected.xml,738,Did not expect element org there
+data/processed/tei/reports/1897_report/1897_final_injected.xml,738,Element listOrg has extra content: org
+data/processed/tei/reports/1897_report/1897_final_marked.xml,234,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1897_report/1897_final_marked.xml,236,Invalid attribute subtype for element orgName
+data/processed/tei/reports/1897_report/1897_final_marked.xml,237,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1897_report/1897_final_marked.xml,237,Did not expect element ref there
+data/processed/tei/reports/1897_report/1897_final_marked.xml,603,Did not expect element place there
+data/processed/tei/reports/1897_report/1897_final_marked.xml,603,"Expecting element desc, got place"
+data/processed/tei/reports/1897_report/1897_final_marked.xml,605,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1897_report/1897_final_marked.xml,608,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1897_report/1897_final_marked.xml,607,Did not expect element place there
+data/processed/tei/reports/1897_report/1897_final_marked.xml,607,Element listPlace has extra content: place
+data/processed/tei/reports/1897_report/1897_final_marked.xml,734,Did not expect element org there
+data/processed/tei/reports/1897_report/1897_final_marked.xml,734,"Expecting element desc, got org"
+data/processed/tei/reports/1897_report/1897_final_marked.xml,736,Invalid attribute subtype for element orgName
+data/processed/tei/reports/1897_report/1897_final_marked.xml,739,Invalid attribute subtype for element orgName
+data/processed/tei/reports/1897_report/1897_final_marked.xml,738,Did not expect element org there
+data/processed/tei/reports/1897_report/1897_final_marked.xml,738,Element listOrg has extra content: org
+data/processed/tei/reports/1900_report/1900_final_marked.xml,502,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,505,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,505,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,505,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,507,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,507,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,507,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,509,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,511,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,511,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,511,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,511,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,513,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,513,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,513,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,513,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,513,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,513,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,515,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,515,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,517,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,517,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,517,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,519,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,519,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,521,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,521,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,521,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,521,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,521,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,521,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,521,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,521,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,521,Invalid attribute subtype for element orgName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,523,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,523,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,523,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,523,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,523,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,525,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,525,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,525,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,525,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,527,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,527,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,527,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,527,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,527,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,529,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,529,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,529,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,529,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,529,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,534,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,536,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,538,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,538,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,538,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,538,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,538,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,538,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,538,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,538,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,538,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,538,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,538,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,538,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,540,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,540,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,540,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,540,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,540,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,540,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,540,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,540,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,540,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,540,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,540,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,540,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,544,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,545,Did not expect element ref there
+data/processed/tei/reports/1900_report/1900_final_marked.xml,900,Did not expect element person there
+data/processed/tei/reports/1900_report/1900_final_marked.xml,900,"Expecting element desc, got person"
+data/processed/tei/reports/1900_report/1900_final_marked.xml,902,Invalid attribute subtype for element persName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,905,Invalid attribute subtype for element persName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,904,Did not expect element person there
+data/processed/tei/reports/1900_report/1900_final_marked.xml,904,Element listPerson has extra content: person
+data/processed/tei/reports/1900_report/1900_final_marked.xml,935,Did not expect element place there
+data/processed/tei/reports/1900_report/1900_final_marked.xml,935,"Expecting element desc, got place"
+data/processed/tei/reports/1900_report/1900_final_marked.xml,937,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,940,Invalid attribute subtype for element placeName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,939,Did not expect element place there
+data/processed/tei/reports/1900_report/1900_final_marked.xml,939,Element listPlace has extra content: place
+data/processed/tei/reports/1900_report/1900_final_marked.xml,1030,Did not expect element org there
+data/processed/tei/reports/1900_report/1900_final_marked.xml,1030,"Expecting element desc, got org"
+data/processed/tei/reports/1900_report/1900_final_marked.xml,1032,Invalid attribute subtype for element orgName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,1035,Invalid attribute subtype for element orgName
+data/processed/tei/reports/1900_report/1900_final_marked.xml,1034,Did not expect element org there
+data/processed/tei/reports/1900_report/1900_final_marked.xml,1034,Element listOrg has extra content: org
